@@ -1,290 +1,483 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bahati Okoth – IT Specialist | Networking & Cybersecurity</title>
-<meta name="description" content="Professional IT Specialist with 5+ years in networking, cybersecurity, systems support and data solutions.">
-<meta name="theme-color" content="#0b0d14">
+<title>Bahati Okoth – IT Specialist in Kisumu | Networking, CCTV &amp; Cybersecurity</title>
+<meta name="description" content="IT Specialist in Kisumu, Kenya: network setup, CCTV installation, cybersecurity, PC repair and IT support. 5+ years of experience. Message on WhatsApp for a quote.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bahati Okoth – IT Specialist in Kisumu">
+<meta property="og:description" content="Network setup, CCTV installation, cybersecurity, PC repair and IT support in Kisumu and across Kenya.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Bahati Okoth – IT Specialist","description":"Networking, CCTV installation, cybersecurity, PC repair and IT support in Kisumu, Kenya.","areaServed":"Kenya","address":{"@type":"PostalAddress","addressLocality":"Kisumu","addressCountry":"KE"},"telephone":"+254790563477","email":"okoth.bahati@gmail.com","sameAs":["https://linkedin.com/in/bahati-okoth","https://facebook.com/Bahati-Solomon-Okoth"]}</script>
+<meta name="theme-color" content="#070912">
+<script>
+/* apply a saved theme choice before the page paints (no flash); default is dark */
+try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}
+/* lite mode: switch off heavy effects on low-memory / data-saver / budget Android phones */
+try{var nv=navigator,cn=nv.connection||{};if((nv.deviceMemory&&nv.deviceMemory<=2)||cn.saveData||(nv.hardwareConcurrency&&nv.hardwareConcurrency<=4&&/Android|Mobi/i.test(nv.userAgent)))document.documentElement.classList.add("lite")}catch(e){}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
+/* ───────── THEME TOKENS ───────── */
 :root{
-  --bg:#f6f7fb;
-  --bg-soft:#eef0f8;
+  --bg:#f5f6fb;
+  --bg-soft:rgba(236,239,249,0.72);
   --surface:#ffffff;
-  --surface-2:#f1f3fa;
-  --border:rgba(15,20,40,.09);
+  --solid:#ffffff;
+  --surface2:#eff1fa;
+  --field:#f5f6fb;
+  --border:rgba(15,20,40,0.09);
   --ink:#0d1020;
+  --ink2:#2d3148;
   --text:#3b4160;
   --muted:#6b7194;
-  --accent:#4a63ff;
-  --accent-2:#00c2a8;
-  --accent-soft:rgba(74,99,255,.1);
-  --teal-soft:rgba(0,194,168,.12);
-  --warn:#c77700;
-  --warn-soft:rgba(255,170,0,.12);
-  --shadow:0 1px 2px rgba(15,20,40,.04),0 8px 30px rgba(15,20,40,.06);
-  --shadow-lg:0 20px 60px rgba(74,99,255,.15);
+  --blue:#4a63ff;
+  --blue2:#6277ff;
+  --gold:#4a63ff;
+  --blue-dim:rgba(74,99,255,0.1);
+  --teal:#00a98a;
+  --teal-dim:rgba(0,169,138,0.12);
   --grad:linear-gradient(135deg,#4a63ff 0%,#00c2a8 100%);
+  --shadow:0 1px 2px rgba(15,20,40,.04),0 8px 30px rgba(15,20,40,.06);
+  --shadow-lg:0 18px 50px rgba(74,99,255,.16);
+  --nav-bg:rgba(255,255,255,0.75);
+  --menu-bg:rgba(255,255,255,0.98);
+  --footer-bg:#0d1020;
+  --warn:#c77700;
+  --note:#92600a;
+  --net-opacity:.5;
+  --glow-a:rgba(74,99,255,.10);
+  --glow-b:rgba(0,194,168,.08);
   --r:20px;
-  --nav-bg:rgba(246,247,251,.72);
-  --font-display:"Space Grotesk","Inter",system-ui,sans-serif;
-  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 [data-theme="dark"]{
-  --bg:#0a0c14;
-  --bg-soft:#0e1119;
-  --surface:#121624;
-  --surface-2:#181d2f;
-  --border:rgba(255,255,255,.08);
-  --ink:#f3f5ff;
-  --text:#b4b9d3;
-  --muted:#7f86a8;
-  --accent:#7b8dff;
-  --accent-2:#2de0c4;
-  --accent-soft:rgba(123,141,255,.14);
-  --teal-soft:rgba(45,224,196,.12);
+  --bg:#070912;
+  --bg-soft:rgba(14,18,34,0.55);
+  --surface:rgba(20,25,46,0.68);
+  --solid:#10142a;
+  --surface2:rgba(255,255,255,0.06);
+  --field:rgba(255,255,255,0.04);
+  --border:rgba(255,255,255,0.09);
+  --ink:#f4f6ff;
+  --ink2:#dfe3ff;
+  --text:#b9bedb;
+  --muted:#8c93b8;
+  --blue:#7b8dff;
+  --blue2:#93a1ff;
+  --gold:#7b8dff;
+  --blue-dim:rgba(123,141,255,0.14);
+  --teal:#2de0c4;
+  --teal-dim:rgba(45,224,196,0.12);
+  --grad:linear-gradient(135deg,#6a80ff 0%,#2de0c4 100%);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 34px rgba(0,0,0,.28);
+  --shadow-lg:0 20px 60px rgba(40,60,200,.28);
+  --nav-bg:rgba(10,13,26,0.7);
+  --menu-bg:rgba(7,9,18,0.98);
+  --footer-bg:#04050b;
   --warn:#ffb84d;
-  --warn-soft:rgba(255,184,77,.1);
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 30px rgba(0,0,0,.25);
-  --shadow-lg:0 20px 60px rgba(123,141,255,.18);
-  --grad:linear-gradient(135deg,#7b8dff 0%,#2de0c4 100%);
-  --nav-bg:rgba(10,12,20,.7);
+  --note:#ffb84d;
+  --net-opacity:.8;
+  --glow-a:rgba(106,128,255,.18);
+  --glow-b:rgba(45,224,196,.12);
 }
 
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
-img{max-width:100%;display:block}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
 
-/* ambient glow */
+/* ambient glow + neural canvas */
 body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
   background:
-   radial-gradient(600px 400px at 85% -5%,var(--accent-soft),transparent 70%),
-   radial-gradient(500px 400px at -5% 40%,var(--teal-soft),transparent 70%)}
+    radial-gradient(700px 480px at 88% -8%,var(--glow-a),transparent 70%),
+    radial-gradient(600px 460px at -6% 48%,var(--glow-b),transparent 70%),
+    radial-gradient(500px 380px at 60% 108%,var(--glow-a),transparent 70%)}
+#neural{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:var(--net-opacity)}
 
-/* progress bar */
-.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:300}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:300;box-shadow:0 0 12px var(--blue)}
 
-/* ── NAV ── */
-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:200;width:min(1180px,calc(100% - 28px));
-  display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem .7rem .6rem 1rem;
-  background:var(--nav-bg);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);
-  border:1px solid var(--border);border-radius:100px;box-shadow:var(--shadow)}
-.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.nav-photo{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:center top;background:var(--grad);flex-shrink:0}
-.nav-name{font-family:var(--font-display);font-size:.98rem;font-weight:600;color:var(--ink)}
-.nav-links{display:flex;gap:.15rem;list-style:none}
-.nav-links a{display:block;padding:.45rem .85rem;font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:100px;transition:color .2s,background .2s}
-.nav-links a:hover,.nav-links a.active{color:var(--ink);background:var(--surface-2)}
+/* ───────── NAV ───────── */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:200;width:min(1200px,calc(100% - 28px));display:flex;justify-content:space-between;align-items:center;padding:.6rem .7rem .6rem 1rem;background:var(--nav-bg);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--border);border-radius:100px;box-shadow:var(--shadow)}
+.nav-brand{display:flex;align-items:center;gap:12px}
+.nav-photo{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--blue);flex-shrink:0}
+.nav-name{font-family:var(--display);font-size:1rem;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.nav-links{display:flex;gap:.1rem;list-style:none}
+.nav-links a{display:block;padding:.45rem .75rem;font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:100px;transition:color .2s,background .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--ink);background:var(--surface2)}
+.nav-links a.ai-link{color:var(--teal)}
 .nav-actions{display:flex;align-items:center;gap:.5rem}
-.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:transform .2s,border-color .2s}
-.icon-btn:hover{border-color:var(--accent);transform:rotate(12deg)}
-.icon-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.icon-sun{display:none}
-[data-theme="dark"] .icon-sun{display:block}
-[data-theme="dark"] .icon-moon{display:none}
-.nav-cta{background:var(--ink);color:var(--bg);border-radius:100px;padding:.6rem 1.3rem;font-size:13.5px;font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.theme-btn{width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:transform .25s,border-color .2s}
+.theme-btn:hover{border-color:var(--blue);transform:rotate(15deg)}
+.theme-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme-btn .sun{display:none}
+[data-theme="dark"] .theme-btn .sun{display:block}
+[data-theme="dark"] .theme-btn .moon{display:none}
+.nav-cta{background:var(--ink);color:var(--bg);border-radius:100px;padding:.6rem 1.35rem;font-size:13.5px;font-weight:600;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .nav-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow-lg)}
-.hamburger{display:none}
-.mobile-menu{display:none;position:fixed;inset:0;background:var(--bg);z-index:150;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
+.hamburger span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;inset:0;background:var(--menu-bg);backdrop-filter:blur(24px);z-index:150;flex-direction:column;align-items:center;justify-content:center;gap:1.4rem}
 .mobile-menu.open{display:flex}
-.mobile-menu a{font-family:var(--font-display);font-size:2rem;font-weight:600;color:var(--ink);text-decoration:none}
-.mobile-menu a:hover{color:var(--accent)}
+.mobile-menu a{font-family:var(--display);font-size:1.9rem;font-weight:600;color:var(--ink);text-decoration:none;transition:color .2s}
+.mobile-menu a:hover{color:var(--blue)}
+.mobile-menu .close-btn{position:absolute;top:1.5rem;right:1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:50%;width:44px;height:44px;font-size:18px;cursor:pointer;color:var(--ink);display:flex;align-items:center;justify-content:center}
 
-/* ── LAYOUT ── */
-section{position:relative;z-index:1}
-.wrap{max-width:1180px;margin:0 auto;padding:6rem 1.5rem}
-.sec-head{max-width:640px;margin-bottom:3rem}
-.sec-tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.9rem}
-.sec-tag::before{content:"";width:18px;height:2px;border-radius:2px;background:var(--grad)}
-h1,h2,h3{font-family:var(--font-display);color:var(--ink);letter-spacing:-.02em}
-h2{font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.1}
-.sec-head p{margin-top:1rem;color:var(--muted);font-size:1.02rem}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,transparent);box-shadow:var(--shadow-lg)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-size:12px;font-weight:500;padding:4px 11px;border-radius:100px;background:var(--surface-2);color:var(--muted);border:1px solid var(--border)}
-.tag.b{background:var(--accent-soft);color:var(--accent);border-color:transparent}
-.tag.t{background:var(--teal-soft);color:var(--accent-2);border-color:transparent}
-
-/* ── HERO ── */
-#hero .wrap{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4rem;padding-top:8.5rem;padding-bottom:4rem}
-.pill{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:500;color:var(--text);padding:6px 14px 6px 8px;border-radius:100px;background:var(--surface);border:1px solid var(--border);margin-bottom:1.6rem}
-.pill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 4px var(--teal-soft);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 4px var(--teal-soft)}50%{box-shadow:0 0 0 8px transparent}}
-h1{font-size:clamp(2.8rem,6vw,5rem);font-weight:700;line-height:1.02;margin-bottom:1.4rem}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-desc{font-size:1.1rem;color:var(--muted);max-width:520px;margin-bottom:2.2rem}
-.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:3rem}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:.9rem 1.7rem;border-radius:100px;font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
-.btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 28px rgba(74,99,255,.3)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(74,99,255,.4)}
-.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--border)}
-.btn-ghost:hover{border-color:var(--accent);transform:translateY(-2px)}
-.hero-stats{display:grid;grid-template-columns:repeat(4,auto);gap:2rem;justify-content:start;padding-top:2rem;border-top:1px solid var(--border)}
-.stat-num{font-family:var(--font-display);font-size:2.1rem;font-weight:700;color:var(--ink);line-height:1}
+/* ───────── HERO ───────── */
+#hero{position:relative;z-index:1;min-height:100vh;display:grid;grid-template-columns:1.1fr 0.9fr;align-items:center;gap:4rem;padding:9rem 2rem 5rem;max-width:1244px;margin:0 auto}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:1.5rem}
+.hero-eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--grad)}
+.hero-name-tag{font-size:.95rem;font-weight:500;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.75rem}
+h1{font-family:var(--display);font-size:clamp(3rem,5.6vw,5.4rem);font-weight:700;line-height:1.02;letter-spacing:-.03em;color:var(--ink);margin-bottom:1.5rem}
+h1 .gold{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(106,128,255,.35))}
+h1 .outline{-webkit-text-stroke:2px var(--blue);color:transparent}
+.hero-type{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:13.5px;color:var(--teal);background:var(--teal-dim);border:1px solid color-mix(in srgb,var(--teal) 28%,transparent);padding:.55rem 1rem;border-radius:12px;margin-bottom:1.4rem;max-width:100%}
+.hero-type b{color:var(--muted);font-weight:500}
+.hero-type .caret{display:inline-block;width:2px;height:1.1em;background:var(--teal);margin-left:2px;vertical-align:-2px;animation:caret 1s steps(1) infinite}
+@keyframes caret{50%{opacity:0}}
+.hero-desc{font-size:1.08rem;color:var(--muted);max-width:500px;margin-bottom:2.5rem;font-weight:400;line-height:1.8}
+.hero-btns{display:flex;gap:.85rem;flex-wrap:wrap;margin-bottom:3.5rem}
+.btn-gold{background:var(--grad);color:#fff;padding:.9rem 2rem;border-radius:100px;font-size:14.5px;font-weight:600;text-decoration:none;box-shadow:0 8px 26px rgba(74,99,255,.3);transition:transform .2s,box-shadow .2s}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(74,99,255,.45)}
+.btn-line{background:var(--surface);color:var(--ink);border:1px solid var(--border);padding:.9rem 2rem;border-radius:100px;font-size:14.5px;font-weight:500;text-decoration:none;transition:border-color .2s,transform .2s}
+.btn-line:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.5rem;padding-top:2.25rem;border-top:1px solid var(--border)}
+.stat-num{font-family:var(--display);font-size:2.2rem;font-weight:700;color:var(--ink);line-height:1;letter-spacing:-.02em}
 .stat-lbl{font-size:12.5px;color:var(--muted);margin-top:6px}
 
-.hero-right{display:flex;flex-direction:column;gap:1rem;align-items:flex-end}
-.profile-card{width:100%;max-width:370px;overflow:hidden;position:relative;padding:10px}
-.profile-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.5;pointer-events:none}
-.profile-img-wrap{border-radius:14px;overflow:hidden;background:var(--grad);aspect-ratio:1/1.02}
-.profile-card-img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.profile-card-body{padding:1.2rem .7rem .7rem}
-.profile-card-name{font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--ink)}
-.profile-card-role{font-size:13px;color:var(--accent);font-weight:600;margin-top:2px}
-.profile-card-location{font-size:13px;color:var(--muted);margin-top:6px}
-.mini-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;width:100%;max-width:370px}
-.mini-card{padding:.9rem .5rem;text-align:center;border-radius:16px}
-.mini-card:hover{transform:translateY(-3px)}
-.mini-card span{display:block;font-size:1.4rem;margin-bottom:.2rem}
-.mini-card div{font-size:12px;color:var(--muted);font-weight:500}
+.hero-right{display:flex;flex-direction:column;gap:1.25rem;align-items:flex-end}
+.profile-card{background:var(--surface);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);border-radius:24px;overflow:hidden;width:100%;max-width:340px;position:relative;box-shadow:var(--shadow-lg)}
+.profile-card::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;pointer-events:none}
+.profile-card-img{width:100%;height:280px;object-fit:cover;object-position:center top;display:block}
+.profile-card-body{padding:1.5rem}
+.profile-card-name{font-family:var(--display);font-size:1.3rem;font-weight:700;color:var(--ink);margin-bottom:4px}
+.profile-card-role{font-size:13px;color:var(--blue);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.profile-card-location{font-size:13px;color:var(--muted);margin-top:6px;display:flex;align-items:center;gap:6px}
+.avail-badge{display:inline-flex;align-items:center;gap:7px;background:var(--teal-dim);color:var(--teal);font-size:12px;font-weight:600;padding:6px 14px;border-radius:100px;border:1px solid rgba(0,169,138,0.25);margin-top:1rem}
+.avail-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
 
-/* ── SERVICES (bento) ── */
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.svc{padding:1.9rem}
-.svc.big{grid-column:span 2;background:linear-gradient(135deg,var(--accent-soft),var(--surface) 70%)}
-.svc-icon{width:48px;height:48px;border-radius:14px;background:var(--accent-soft);display:grid;place-items:center;font-size:1.4rem;margin-bottom:1.2rem}
-.svc-num{float:right;font-family:var(--font-display);font-size:.85rem;font-weight:600;color:var(--muted)}
-.svc h3{font-size:1.15rem;font-weight:600;margin-bottom:.5rem}
-.svc p{font-size:14.5px;color:var(--muted)}
+.mini-cards{display:flex;gap:.85rem;width:100%;max-width:340px}
+.mini-card{flex:1;background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem;text-align:center;box-shadow:var(--shadow);transition:border-color .25s,transform .25s}
+.mini-card:hover{border-color:var(--blue);transform:translateY(-3px)}
+.mini-card-icon{font-size:1.5rem;margin-bottom:.5rem;display:block}
+.mini-card-label{font-size:12px;color:var(--muted);line-height:1.4;font-weight:500}
 
-/* ── SKILLS ── */
+/* ───────── SHARED ───────── */
+.section-wrap{max-width:1244px;margin:0 auto;padding:6rem 2rem;position:relative;z-index:1}
+.sec-tag{font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-bottom:.8rem;display:flex;align-items:center;gap:10px}
+.sec-tag::before{content:"";width:20px;height:2px;border-radius:2px;background:var(--grad)}
+h2{font-family:var(--display);font-size:clamp(2rem,3.6vw,3.1rem);font-weight:700;color:var(--ink);letter-spacing:-.025em;line-height:1.1}
+.divider{display:none}
+section{position:relative;z-index:1}
+
+/* cursor spotlight on cards */
+.spot{position:relative}
+.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--blue) 16%,transparent),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:0}
+.spot:hover::before{opacity:1}
+
+/* ───────── SERVICES ───────── */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.svc{background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:2rem;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}
+.svc:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--blue) 45%,transparent);box-shadow:var(--shadow-lg)}
+.svc.hero-svc{grid-column:span 2;background:linear-gradient(135deg,var(--blue-dim),var(--surface) 70%)}
+.svc-num{font-family:var(--display);font-size:12px;font-weight:600;color:var(--blue);letter-spacing:.12em;margin-bottom:1.1rem}
+.svc-icon{width:50px;height:50px;border-radius:14px;background:var(--blue-dim);display:grid;place-items:center;font-size:1.5rem;margin-bottom:1.1rem}
+.svc h3{font-family:var(--display);font-size:1.15rem;font-weight:600;color:var(--ink);margin-bottom:.5rem;letter-spacing:-.01em}
+.svc p{font-size:14px;color:var(--muted);line-height:1.7}
+
+/* ───────── AI & AUTOMATION ───────── */
+#ai .ai-head{max-width:680px}
+#ai .ai-lead{margin-top:1rem;font-size:1.02rem;color:var(--muted);line-height:1.8}
+.ai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
+.ai-card{background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:1.8rem;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s;overflow:hidden}
+.ai-card::after{content:"";position:absolute;top:-60px;right:-60px;width:160px;height:160px;border-radius:50%;background:var(--grad);opacity:.12;filter:blur(30px);pointer-events:none}
+.ai-card:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--teal) 55%,transparent);box-shadow:var(--shadow-lg)}
+.ai-ic{width:48px;height:48px;border-radius:14px;background:var(--grad);display:grid;place-items:center;font-size:1.4rem;margin-bottom:1.1rem;box-shadow:0 8px 22px rgba(74,99,255,.3);position:relative;z-index:1}
+.ai-card h3{font-family:var(--display);font-size:1.08rem;font-weight:600;color:var(--ink);margin-bottom:.5rem;letter-spacing:-.01em;position:relative;z-index:1}
+.ai-card p{font-size:13.5px;color:var(--muted);line-height:1.7;margin-bottom:1rem;position:relative;z-index:1}
+.ai-card .tags{position:relative;z-index:1}
+.ai-cta{margin-top:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;background:linear-gradient(135deg,var(--blue-dim),var(--teal-dim));border:1px solid var(--border);border-radius:var(--r);padding:1.3rem 1.6rem}
+.ai-cta p{font-size:14.5px;color:var(--text);max-width:640px}
+.ai-cta a{background:var(--grad);color:#fff;padding:.7rem 1.5rem;border-radius:100px;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;box-shadow:0 8px 22px rgba(74,99,255,.28)}
+
+/* ───────── SKILLS ───────── */
 #skills{background:var(--bg-soft)}
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.skill{padding:1.5rem}
-.skill-top{display:flex;align-items:center;gap:.8rem;margin-bottom:.9rem}
-.sk-icon{width:42px;height:42px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;font-size:1.25rem}
-.sk-name{font-family:var(--font-display);font-size:1.02rem;font-weight:600;color:var(--ink)}
-.sk-desc{font-size:13.5px;color:var(--muted);margin-bottom:1rem}
+.skills-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:4.5rem;align-items:start}
+.skill-items{display:flex;flex-direction:column;gap:.8rem}
+.skill-item{display:grid;grid-template-columns:3rem 1fr auto;align-items:center;gap:1.1rem;background:var(--surface);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:var(--r);padding:1.2rem 1.4rem;box-shadow:var(--shadow);transition:border-color .25s,transform .25s,box-shadow .25s}
+.skill-item:hover{border-color:var(--blue);transform:translateX(6px);box-shadow:var(--shadow-lg)}
+.sk-icon{font-size:1.4rem;width:44px;height:44px;border-radius:12px;background:var(--surface2);display:grid;place-items:center}
+.sk-name{font-family:var(--display);font-size:1rem;font-weight:600;color:var(--ink);margin-bottom:3px}
+.sk-desc{font-size:12.5px;color:var(--muted)}
+.sk-tags{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+.sk-tag{font-size:11px;font-weight:500;padding:3px 10px;border-radius:100px;background:var(--blue-dim);color:var(--blue)}
+.sk-tag.t{background:var(--teal-dim);color:var(--teal)}
+.sk-tag.w{background:var(--surface2);color:var(--muted);border:1px solid var(--border)}
 
-/* ── TIMELINE ── */
-.timeline{display:flex;flex-direction:column;gap:1rem;position:relative}
-.tl-card{display:grid;grid-template-columns:56px 1fr;gap:1.4rem;padding:1.8rem}
-.tl-icon{width:52px;height:52px;border-radius:15px;background:var(--grad);display:grid;place-items:center;font-size:1.4rem;box-shadow:0 8px 20px rgba(74,99,255,.25)}
-.tl-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:.6rem;margin-bottom:.7rem}
-.tl-role{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--ink)}
-.tl-co{font-size:13.5px;font-weight:600;color:var(--accent);margin-top:2px}
-.tl-dur{font-size:12px;font-weight:600;padding:5px 13px;border-radius:100px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
-.tl-desc{font-size:14.5px;margin-bottom:1rem}
+/* ───────── EXPERIENCE / EDUCATION ───────── */
+#education .section-wrap{padding-top:0}
+.exp-wrap{display:flex;flex-direction:column;gap:1rem;margin-top:3rem}
+.exp-card{display:grid;grid-template-columns:64px 1fr;gap:1.6rem;background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:2rem;box-shadow:var(--shadow);transition:border-color .3s,transform .3s,box-shadow .3s}
+.exp-card:hover{border-color:color-mix(in srgb,var(--blue) 45%,transparent);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.exp-icon-wrap{display:flex;flex-direction:column;align-items:center;gap:.5rem}
+.exp-icon{width:52px;height:52px;border-radius:15px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;box-shadow:0 8px 20px rgba(74,99,255,.25)}
+.exp-line2{width:2px;flex:1;background:var(--border);border-radius:2px;min-height:16px}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:.75rem;margin-bottom:.75rem}
+.exp-role{font-family:var(--display);font-size:1.2rem;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.exp-co{font-size:13.5px;font-weight:600;color:var(--blue);margin-top:3px}
+.exp-dur{font-size:12px;font-weight:600;padding:5px 14px;background:var(--blue-dim);color:var(--blue);border-radius:100px;white-space:nowrap}
+.exp-desc{font-size:14.5px;color:var(--text);line-height:1.75;margin-bottom:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:500;padding:4px 12px;border-radius:100px;background:var(--surface2);color:var(--muted);border:1px solid var(--border)}
 
-/* ── CERTS ── */
+/* ───────── PROJECTS ───────── */
+#projects{background:var(--bg-soft)}
+.proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:3rem}
+.proj{background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:2rem;position:relative;overflow:hidden;box-shadow:var(--shadow);transition:border-color .3s,transform .3s,box-shadow .3s}
+.proj:hover{border-color:color-mix(in srgb,var(--blue) 45%,transparent);transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.proj.wide{grid-column:span 2;background:linear-gradient(135deg,var(--blue-dim),var(--surface) 65%)}
+.proj-num{position:absolute;top:1.2rem;right:1.8rem;font-family:var(--display);font-size:4.5rem;font-weight:700;color:var(--ink);opacity:.05;line-height:1;user-select:none}
+.proj-cat{display:inline-block;font-size:11.5px;font-weight:600;padding:4px 13px;border-radius:100px;background:var(--blue-dim);color:var(--blue);letter-spacing:.04em;margin-bottom:1.2rem}
+.proj h3{font-family:var(--display);font-size:1.25rem;font-weight:600;color:var(--ink);margin-bottom:.6rem;line-height:1.25;letter-spacing:-.01em}
+.proj p{font-size:14.5px;color:var(--text);line-height:1.75;margin-bottom:1.2rem}
+
+/* ───────── CERTIFICATIONS ───────── */
 #certifications{background:var(--bg-soft)}
-.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.cert-card{display:flex;gap:1.3rem;padding:1.9rem;align-items:flex-start}
-.cert-logo{flex-shrink:0;width:54px;height:54px;border-radius:15px;background:var(--accent-soft);display:grid;place-items:center;font-size:1.7rem}
-.cert-status{display:inline-block;font-size:11px;font-weight:700;padding:3px 11px;border-radius:100px;margin-bottom:.7rem;letter-spacing:.05em;text-transform:uppercase;background:var(--warn-soft);color:var(--warn)}
-.cert-name{font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--ink)}
-.cert-issuer{font-size:13px;font-weight:600;color:var(--accent);margin:2px 0 .7rem}
-.cert-desc{font-size:14px;margin-bottom:1rem}
-.cert-note{margin-top:1rem;background:var(--warn-soft);border:1px solid color-mix(in srgb,var(--warn) 30%,transparent);border-radius:16px;padding:1rem 1.3rem;font-size:14px;color:var(--warn)}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:3rem}
+.cert-card{background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:2rem;display:flex;gap:1.4rem;align-items:flex-start;box-shadow:var(--shadow);transition:border-color .3s,transform .3s,box-shadow .3s}
+.cert-card:hover{border-color:color-mix(in srgb,var(--blue) 45%,transparent);transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.cert-logo{font-size:2rem;flex-shrink:0;width:56px;height:56px;background:var(--blue-dim);border-radius:15px;display:flex;align-items:center;justify-content:center}
+.cert-status{display:inline-block;font-size:11px;font-weight:700;padding:3px 12px;border-radius:100px;margin-bottom:.75rem;letter-spacing:.05em}
+.cert-status.in-progress{background:rgba(255,165,0,0.12);color:var(--warn)}
+.cert-status.completed{background:var(--teal-dim);color:var(--teal)}
+.cert-name{font-family:var(--display);font-size:1.2rem;font-weight:600;color:var(--ink);margin-bottom:3px;letter-spacing:-.01em}
+.cert-issuer{font-size:13px;font-weight:600;color:var(--blue);margin-bottom:.75rem}
+.cert-desc{font-size:14px;color:var(--text);line-height:1.7;margin-bottom:1rem}
+.cert-note{margin-top:1.25rem;background:rgba(255,165,0,0.09);border:1px solid rgba(255,165,0,0.25);border-radius:16px;padding:1rem 1.3rem;font-size:14px;color:var(--note);line-height:1.6}
 
-/* ── PROJECTS ── */
-.proj-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
-.proj{grid-column:span 3;padding:2rem;position:relative;overflow:hidden}
-.proj.wide{grid-column:span 6;background:linear-gradient(135deg,var(--accent-soft),var(--surface) 65%)}
-.proj-num{position:absolute;top:.8rem;right:1.4rem;font-family:var(--font-display);font-size:4.5rem;font-weight:700;color:var(--ink);opacity:.05;line-height:1;user-select:none}
-.proj-cat{display:inline-block;font-size:11.5px;font-weight:600;padding:4px 12px;border-radius:100px;background:var(--accent-soft);color:var(--accent);margin-bottom:1.1rem}
-.proj h3{font-size:1.25rem;font-weight:600;margin-bottom:.6rem;line-height:1.25}
-.proj p{font-size:14.5px;margin-bottom:1.2rem;max-width:760px}
-
-/* ── CONTACT ── */
-#contact{background:var(--bg-soft)}
+/* ───────── CONTACT ───────── */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
-.contact-intro{margin:1rem 0 2rem;color:var(--muted)}
-.contact-info{display:flex;flex-direction:column;gap:.8rem}
-.ci{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:16px}
-.ci:hover{transform:none}
-.ci-ic{width:42px;height:42px;border-radius:12px;background:var(--accent-soft);display:grid;place-items:center;font-size:1.1rem;flex-shrink:0}
-.ci-lbl{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.contact-intro p{font-size:15px;color:var(--text);line-height:1.85;margin-top:1rem;margin-bottom:2rem}
+.contact-info{display:flex;flex-direction:column;gap:.8rem;margin-bottom:2rem}
+.ci{display:flex;align-items:center;gap:1rem;background:var(--surface);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--border);border-radius:16px;padding:1rem 1.25rem;box-shadow:var(--shadow)}
+.ci-ic{width:42px;height:42px;border-radius:12px;background:var(--blue-dim);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.ci-lbl{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
 .ci-val{font-size:14.5px;font-weight:500;color:var(--ink);word-break:break-word}
-.form-box{padding:2rem}
-.form-box:hover{transform:none}
-.form-box h3{font-size:1.45rem;font-weight:600;margin-bottom:.3rem}
-.form-box>p{font-size:14px;color:var(--muted);margin-bottom:1.5rem}
-.fg{margin-bottom:1rem}
-.fl{display:block;font-size:12px;font-weight:600;color:var(--ink);margin-bottom:6px;letter-spacing:.04em}
-.fi{width:100%;padding:.8rem 1rem;border:1.5px solid var(--border);border-radius:12px;font-family:inherit;font-size:14.5px;color:var(--ink);background:var(--bg);outline:none;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
-select.fi{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%237f86a8' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.4rem}
-.fi:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
-.fi.invalid{border-color:#ff5c6c;box-shadow:0 0 0 4px rgba(255,92,108,.12)}
-.fi::placeholder{color:var(--muted);opacity:.8}
+.form-box{background:var(--surface);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);border-radius:24px;padding:2.25rem;box-shadow:var(--shadow-lg)}
+.form-box h3{font-family:var(--display);font-size:1.45rem;font-weight:600;color:var(--ink);margin-bottom:.4rem;letter-spacing:-.01em}
+.form-box>p{font-size:14px;color:var(--muted);margin-bottom:1.6rem}
+.fg{margin-bottom:1.1rem}
+.fl{display:block;font-size:12px;font-weight:600;color:var(--ink2);margin-bottom:6px;letter-spacing:.05em;text-transform:uppercase}
+.fi{width:100%;padding:.85rem 1rem;border:1.5px solid var(--border);border-radius:12px;font-family:var(--body);font-size:14.5px;color:var(--ink);background:var(--field);outline:none;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+select.fi{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%238c93b8' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.4rem}
+select.fi option{background:var(--solid);color:var(--ink)}
+.fi:focus{border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 18%,transparent)}
+.fi::placeholder{color:var(--muted)}
 textarea.fi{resize:vertical;min-height:120px;line-height:1.6}
-.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
-.fsub{width:100%;justify-content:center;margin-top:.4rem}
+.ai-suggest{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.6rem;padding:.6rem .9rem;border-radius:12px;background:linear-gradient(135deg,var(--blue-dim),var(--teal-dim));border:1px solid var(--border);font-size:13px;color:var(--text)}
+.ai-suggest[hidden]{display:none}
+.ai-suggest .spark{color:var(--teal);font-size:14px}
+.ai-suggest b{color:var(--ink);font-weight:600}
+.ai-suggest button{margin-left:auto;border:none;cursor:pointer;font-family:var(--body);font-size:12px;font-weight:600;padding:.35rem .9rem;border-radius:100px;background:var(--grad);color:#fff}
+.fsub{width:100%;border:none;cursor:pointer;font-family:var(--body);font-size:15px;font-weight:600;padding:1rem;margin-top:.5rem;border-radius:100px;background:var(--grad);color:#fff;box-shadow:0 8px 26px rgba(74,99,255,.28);transition:transform .2s,box-shadow .2s}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(74,99,255,.4)}
 .fsub:disabled{opacity:.7;cursor:wait;transform:none}
-.fstatus{display:none;margin-top:1rem;border-radius:12px;padding:.85rem 1rem;font-size:14px;font-weight:500;text-align:center}
-.fstatus.show{display:block}
-.fstatus.ok{background:var(--teal-soft);color:var(--accent-2)}
-.fstatus.err{background:rgba(255,92,108,.1);color:#ff5c6c}
+.fsuccess{display:none;margin-top:1rem;background:var(--teal-dim);color:var(--teal);border:1px solid rgba(0,169,138,0.25);border-radius:12px;padding:.85rem 1rem;font-size:14px;font-weight:500;text-align:center}
 
-/* ── FOOTER ── */
-footer{position:relative;z-index:1;border-top:1px solid var(--border);background:var(--bg)}
-.foot-inner{max-width:1180px;margin:0 auto;padding:2.5rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem}
-.foot-brand{font-family:var(--font-display);font-size:1.1rem;font-weight:700;color:var(--ink)}
-footer p{font-size:13px;color:var(--muted);margin-top:2px}
-.foot-avail{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--accent-2);font-weight:500}
-.foot-avail::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent-2);animation:pulse 2s infinite}
-.foot-socials{display:flex;gap:.6rem}
-.soc-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;transition:transform .2s,border-color .2s}
-.soc-btn:hover{transform:translateY(-3px);border-color:var(--accent)}
-.soc-btn svg{width:18px;height:18px;fill:var(--ink)}
-.soc-btn.wa svg{fill:#25d366}
+/* ───────── FOOTER ───────── */
+footer{position:relative;z-index:1;background:var(--footer-bg);color:#fff;overflow:hidden}
+.foot-brand{font-family:var(--display);font-size:1.1rem;font-weight:700;color:#fff}
+footer p{font-size:13px;color:rgba(255,255,255,0.45);margin-top:3px}
+.foot-avail{display:flex;align-items:center;gap:8px;font-size:13px;color:#2de0c4;font-weight:500}
+.foot-avail::before{content:"";width:7px;height:7px;border-radius:50%;background:#2de0c4;animation:blink 2s infinite}
+.foot-socials{display:flex;align-items:center;gap:.75rem}
+.soc-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,0.12);background:rgba(255,255,255,0.05);transition:background .2s,transform .2s,border-color .2s;text-decoration:none}
+.soc-btn:hover{background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);transform:translateY(-3px)}
+.soc-btn svg{width:18px;height:18px;fill:#fff}
 
-/* ── REVEAL ── */
+/* ───────── SITE ASSISTANT (chat) ───────── */
+.chat-fab{position:fixed;right:20px;bottom:20px;z-index:260;display:flex;align-items:center;gap:.6rem;padding:.8rem 1.2rem .8rem .95rem;border:none;border-radius:100px;background:var(--grad);color:#fff;font-family:var(--body);font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 10px 32px rgba(74,99,255,.45);transition:transform .2s,box-shadow .2s}
+.chat-fab:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(74,99,255,.55)}
+.chat-fab .fab-ic{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:13px}
+.chat-fab::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(106,128,255,.6);animation:ring 2.6s infinite;pointer-events:none}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(106,128,255,.55)}70%,100%{box-shadow:0 0 0 16px rgba(106,128,255,0)}}
+.chat{position:fixed;right:20px;bottom:84px;z-index:270;width:min(390px,calc(100vw - 24px));height:min(560px,calc(100vh - 110px));display:none;flex-direction:column;background:var(--solid);border:1px solid var(--border);border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden}
+.chat.open{display:flex;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+.chat-head{display:flex;align-items:center;gap:.8rem;padding:1rem 1.1rem;background:var(--grad);color:#fff}
+.chat-av{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.22);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:13px;flex-shrink:0}
+.chat-title{font-family:var(--display);font-size:1rem;font-weight:600;line-height:1.2}
+.chat-sub{font-size:11.5px;opacity:.9;display:flex;align-items:center;gap:6px}
+.chat-sub::before{content:"";width:7px;height:7px;border-radius:50%;background:#7dffe0}
+.chat-x{margin-left:auto;background:rgba(255,255,255,.18);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:15px}
+.chat-log{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem;scroll-behavior:smooth}
+.msg{max-width:86%;padding:.65rem .95rem;border-radius:16px;font-size:14px;line-height:1.55;word-wrap:break-word}
+.msg a{color:inherit;font-weight:600;text-decoration:underline}
+.msg ul{margin:.35rem 0 .1rem 1.1rem}
+.msg.bot{align-self:flex-start;background:var(--surface2);color:var(--text);border-bottom-left-radius:5px}
+.msg.bot a{color:var(--blue)}
+.msg.user{align-self:flex-end;background:var(--grad);color:#fff;border-bottom-right-radius:5px}
+.typing{display:flex;gap:4px;padding:.8rem 1rem}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:dot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:0 1rem .7rem}
+.chip{border:1px solid var(--border);background:var(--surface2);color:var(--ink);font-family:var(--body);font-size:12.5px;font-weight:500;padding:.4rem .85rem;border-radius:100px;cursor:pointer;transition:border-color .2s,background .2s}
+.chip:hover{border-color:var(--blue);background:var(--blue-dim)}
+.chat-form{display:flex;gap:.5rem;padding:.8rem;border-top:1px solid var(--border)}
+.chat-form input{flex:1;min-width:0;padding:.7rem 1rem;border-radius:100px;border:1.5px solid var(--border);background:var(--field);color:var(--ink);font-family:var(--body);font-size:14px;outline:none}
+.chat-form input:focus{border-color:var(--blue)}
+.chat-form button{width:42px;height:42px;border:none;border-radius:50%;background:var(--grad);color:#fff;cursor:pointer;font-size:16px;flex-shrink:0}
+.chat-note{font-size:10.5px;color:var(--muted);text-align:center;padding:0 .8rem .6rem}
+
+/* ───────── ANIMATIONS ───────── */
+/* ───────── CUSTOMER FEATURES ───────── */
+[hidden]{display:none!important}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;padding:.9rem 1.7rem;border-radius:100px;font-size:14.5px;font-weight:600;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,.3);transition:transform .2s,box-shadow .2s}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(37,211,102,.45)}
+.btn-wa svg{width:18px;height:18px;fill:#fff}
+.svc-wa{display:inline-block;margin-top:1rem;font-size:13px;font-weight:600;color:var(--teal);text-decoration:none;position:relative;z-index:1}
+.svc-wa:hover{text-decoration:underline}
+.ci-val a{color:inherit;text-decoration:none;border-bottom:1px dashed var(--muted)}
+.ci-val a:hover{color:var(--blue);border-color:var(--blue)}
+.pkg-lead{margin-top:1rem;color:var(--muted);max-width:640px;font-size:1.02rem;line-height:1.8}
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
+.pkg{background:var(--surface);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:var(--r);padding:2rem;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}
+.pkg:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--blue) 45%,transparent);box-shadow:var(--shadow-lg)}
+.pkg-ic{width:50px;height:50px;border-radius:14px;background:var(--blue-dim);display:grid;place-items:center;font-size:1.5rem;margin-bottom:1.1rem}
+.pkg h3{font-family:var(--display);font-size:1.2rem;font-weight:600;color:var(--ink);margin-bottom:.5rem;letter-spacing:-.01em}
+.pkg>p{font-size:14px;color:var(--muted);line-height:1.7}
+.pkg ul{list-style:none;margin:1rem 0 1.4rem}
+.pkg li{position:relative;padding-left:1.5rem;font-size:14px;color:var(--text);margin-bottom:.45rem}
+.pkg li::before{content:"\2713";position:absolute;left:0;color:var(--teal);font-weight:700}
+.pkg-price{margin-top:auto;padding-top:1rem;border-top:1px solid var(--border);font-family:var(--display);font-size:1.1rem;font-weight:600;color:var(--ink)}
+.pkg-btn{display:block;text-align:center;margin-top:1rem;padding:.8rem;border-radius:100px;background:#25d366;color:#fff;font-weight:600;font-size:14px;text-decoration:none;transition:transform .2s}
+.pkg-btn:hover{transform:translateY(-2px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.25rem}
+.step{display:flex;gap:1rem;align-items:flex-start;padding:1.3rem 1.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow)}
+.step-n{width:36px;height:36px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:700;flex-shrink:0}
+.step b{display:block;color:var(--ink);font-family:var(--display);font-weight:600;margin-bottom:2px}
+.step span{font-size:13.5px;color:var(--muted);line-height:1.6}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:3rem 0 1.5rem}
+.quote{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;box-shadow:var(--shadow)}
+.quote p{color:var(--ink);margin-bottom:.8rem;line-height:1.7}
+.quote cite{font-size:13px;color:var(--muted);font-style:normal}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.gallery figure{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);background:var(--surface);box-shadow:var(--shadow)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gallery figcaption{padding:.7rem 1rem;font-size:13px;color:var(--muted)}
+.wa-fab{position:fixed;right:20px;bottom:84px;z-index:255;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.45);transition:transform .2s}
+.wa-fab:hover{transform:scale(1.08)}
+.wa-fab svg{width:30px;height:30px;fill:#fff}
+body.chat-open .wa-fab{display:none}
+.lite #neural{display:none}
+.lite *,.lite *::before,.lite *::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.lite .spot::before{display:none}
+@media(max-width:1180px){.nav-links a{padding:.45rem .55rem;font-size:13px}}
+@media(max-width:900px){.pkg-grid,.steps,.quotes,.gallery{grid-template-columns:1fr}}
+@media(max-width:768px){.wa-fab{right:12px;bottom:76px}}
+/* ───────── FOOTER (multi-column) + BACK TO TOP ───────── */
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad)}
+.foot-inner{max-width:1244px;margin:0 auto;padding:3.5rem 2rem 2.5rem;display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:3rem}
+.foot-tag{font-size:14px;color:rgba(255,255,255,.55);max-width:320px;margin:.7rem 0 1.4rem;line-height:1.7}
+.foot-col h4{font-family:var(--display);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.92);margin-bottom:1rem}
+.fl-link{display:block;color:rgba(255,255,255,.6);text-decoration:none;font-size:14px;padding:.25rem 0;transition:color .2s,transform .2s}
+.fl-link:hover{color:#fff;transform:translateX(4px)}
+.foot-wa{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;font-weight:600;font-size:14px;padding:.7rem 1.3rem;border-radius:100px;text-decoration:none;margin-bottom:1.1rem;transition:transform .2s}
+.foot-wa:hover{transform:translateY(-2px)}
+.foot-wa svg{width:18px;height:18px;fill:#fff}
+.foot-line{font-size:14px;color:rgba(255,255,255,.6);margin-bottom:.4rem}
+.foot-line a{color:inherit;text-decoration:none}
+.foot-line a:hover{color:#fff}
+.foot-avail{margin-top:1rem}
+.foot-bottom{max-width:1244px;margin:0 auto;padding:1.2rem 2rem;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.foot-bottom p{margin:0}
+.to-top-link{color:rgba(255,255,255,.7);font-size:13px;text-decoration:none;border:1px solid rgba(255,255,255,.14);padding:.45rem 1rem;border-radius:100px;transition:background .2s,color .2s}
+.to-top-link:hover{background:rgba(255,255,255,.1);color:#fff}
+.to-top{position:fixed;left:20px;bottom:20px;z-index:255;width:46px;height:46px;border-radius:50%;border:1px solid var(--border);background:var(--nav-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,border-color .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top.show:hover{border-color:var(--blue);transform:translateY(-3px)}
+.to-top svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.foot-inner{grid-template-columns:1fr;gap:2rem;padding:2.5rem 1.25rem 2rem}.foot-bottom{padding:1.1rem 1.25rem;flex-direction:column;text-align:center}}
+@media(max-width:768px){.to-top{left:12px;bottom:14px}}
 .fade{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.fade.in{opacity:1;transform:none}
+.fade.in{opacity:1;transform:translateY(0)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .fade{opacity:1;transform:none;transition:none}
   *{animation:none!important}
 }
 
-/* ── RESPONSIVE ── */
+/* ───────── RESPONSIVE ───────── */
+@media(max-width:1100px){
+  .ai-grid{grid-template-columns:1fr 1fr}
+}
 @media(max-width:1024px){
-  .nav-links{display:none}
-  .hamburger{display:grid}
-  #hero .wrap{grid-template-columns:1fr;gap:3rem;min-height:auto}
-  .hero-right{align-items:flex-start}
-  .skills-grid{grid-template-columns:1fr 1fr}
+  #hero{padding:8rem 2rem 5rem;gap:3rem}
+  .section-wrap{padding:5rem 2rem}
   .services-grid{grid-template-columns:1fr 1fr}
-  .svc.big{grid-column:span 2}
+  .svc.hero-svc{grid-column:span 2}
+  .cert-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .nav-cta{display:none}
 }
 @media(max-width:768px){
-  .wrap{padding:4.5rem 1.25rem}
-  .nav-cta{display:none}
-  .hero-stats{grid-template-columns:1fr 1fr;gap:1.5rem}
-  .hero-right,.profile-card,.mini-cards{max-width:100%;align-items:stretch}
-  .services-grid,.skills-grid,.cert-grid,.contact-grid{grid-template-columns:1fr}
-  .svc.big{grid-column:span 1}
-  .tl-card{grid-template-columns:1fr;gap:1rem}
-  .proj,.proj.wide{grid-column:span 6}
+  #hero{grid-template-columns:1fr;padding:7rem 1.25rem 4rem;min-height:auto}
+  .hero-right{align-items:center}
+  .profile-card,.mini-cards{max-width:100%}
+  h1{font-size:2.8rem}
+  .hero-stats{gap:1.5rem;flex-wrap:wrap}
+  .section-wrap{padding:4rem 1.25rem}
+  h2{font-size:2rem}
+  .services-grid,.ai-grid{grid-template-columns:1fr}
+  .svc.hero-svc{grid-column:span 1}
+  .skills-wrap{grid-template-columns:1fr;gap:2.5rem}
+  .sk-tags{display:none}
+  .skill-item{grid-template-columns:2.8rem 1fr}
+  .exp-card{grid-template-columns:1fr;gap:1rem}
+  .exp-icon-wrap{flex-direction:row}
+  .exp-line2{width:100%;height:2px;flex:none;min-height:auto}
+  .proj-grid{grid-template-columns:1fr}
+  .proj.wide{grid-column:span 1}
+  .cert-grid{grid-template-columns:1fr}
   .cert-card{flex-direction:column}
-  .contact-grid{gap:2.5rem}
-  .foot-inner{flex-direction:column;text-align:center}
+  .contact-grid{grid-template-columns:1fr;gap:3rem}
+  .chat{right:12px;bottom:78px}
+  .chat-fab{right:12px;bottom:14px}
+  .chat-fab .fab-text{display:none}
+  .chat-fab{padding:.8rem}
 }
 @media(max-width:400px){
+  h1{font-size:2.2rem}
   .hero-btns{flex-direction:column}
-  .btn{justify-content:center}
+  .btn-gold,.btn-line{text-align:center}
+  .stat-num{font-size:2rem}
 }
 </style>
 </head>
 <body>
+<canvas id="neural" aria-hidden="true"></canvas>
 <div class="progress" id="progress"></div>
 
-<nav aria-label="Main">
-  <a href="#hero" class="nav-brand">
-    <img src="bahati.png" alt="" class="nav-photo" onerror="this.style.visibility='hidden'">
+<nav>
+  <div class="nav-brand">
+    <img src="bahati.png" alt="Bahati Okoth" class="nav-photo">
     <span class="nav-name">Bahati Okoth</span>
-  </a>
+  </div>
   <ul class="nav-links">
     <li><a href="#services">Services</a></li>
+    <li><a href="#packages">Pricing</a></li>
+    <li><a href="#ai" class="ai-link">AI</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#education">Education</a></li>
@@ -292,179 +485,289 @@ footer p{font-size:13px;color:var(--muted);margin-top:2px}
     <li><a href="#projects">Work</a></li>
   </ul>
   <div class="nav-actions">
-    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" type="button">
-      <svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      <svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    <button class="theme-btn" onclick="toggleTheme()" aria-label="Switch between dark and light mode" title="Dark / light mode" type="button">
+      <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
-    <a href="#contact" class="nav-cta">Hire Me</a>
-    <button class="icon-btn hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" type="button">
-      <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <a href="#contact" class="nav-cta">Get a Quote</a>
+    <button class="hamburger" onclick="toggleMenu(this)" aria-label="Menu">
+      <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="icon-btn" id="closeBtn" aria-label="Close menu" type="button" style="position:absolute;top:1.2rem;right:1.2rem">
-    <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
-  </button>
-  <a href="#services">Services</a>
-  <a href="#skills">Skills</a>
-  <a href="#experience">Experience</a>
-  <a href="#education">Education</a>
-  <a href="#certifications">Certifications</a>
-  <a href="#projects">Work</a>
-  <a href="#contact" style="color:var(--accent)">Contact Me</a>
+  <button class="close-btn" onclick="closeMenu()">&#x2715;</button>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#packages" onclick="closeMenu()">Pricing</a>
+  <a href="#ai" onclick="closeMenu()">AI &amp; Automation</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#education" onclick="closeMenu()">Education</a>
+  <a href="#certifications" onclick="closeMenu()">Certifications</a>
+  <a href="#projects" onclick="closeMenu()">Work</a>
+  <a href="#contact" onclick="closeMenu()" style="color:var(--gold)">Contact Me</a>
 </div>
 
-<main>
 <!-- HERO -->
 <section id="hero">
-  <div class="wrap">
-    <div class="fade">
-      <div class="pill"><i></i>Available for hire · Kenya</div>
-      <h1>Building <span class="grad-text">secure, reliable</span> IT solutions.</h1>
-      <p class="hero-desc">Hi, I'm Bahati Okoth, an IT Specialist delivering networking, cybersecurity and technology management to businesses and organizations across Kenya, with 5+ years of hands-on experience.</p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn btn-primary">Get in touch &rarr;</a>
-        <a href="#experience" class="btn btn-ghost">View experience</a>
-      </div>
-      <div class="hero-stats">
-        <div><div class="stat-num">5+</div><div class="stat-lbl">Years experience</div></div>
-        <div><div class="stat-num">50+</div><div class="stat-lbl">Devices serviced</div></div>
-        <div><div class="stat-num">2</div><div class="stat-lbl">Major employers</div></div>
-        <div><div class="stat-num">100%</div><div class="stat-lbl">Satisfaction</div></div>
+  <div class="hero-left fade">
+    <div class="hero-eyebrow">IT Specialist in Kisumu, Kenya</div>
+    <div class="hero-name-tag">Bahati Okoth</div>
+    <h1>Building <span class="gold">Secure</span><br><span class="outline">Reliable</span><br>IT Solutions</h1>
+    <div class="hero-type" aria-live="off"><b>&gt;</b><span id="typed">Network design &amp; setup</span><span class="caret"></span></div>
+    <p class="hero-desc">Networks, CCTV, computer repair and IT support for homes, businesses and organizations in Kisumu and across Kenya. 5+ years of hands-on experience — message me on WhatsApp for a quick quote.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-gold">Get in Touch &#8594;</a>
+      <a href="#experience" class="btn-line">View Experience</a>
+      <a href="https://wa.me/254790563477" data-wa="Hello Bahati, I found your website and I'd like to ask about your IT services." target="_blank" rel="noopener" class="btn-wa"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>WhatsApp me</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">5+</div><div class="stat-lbl">Years experience</div></div>
+      <div><div class="stat-num">50+</div><div class="stat-lbl">Devices serviced</div></div>
+      <div><div class="stat-num">2</div><div class="stat-lbl">Major employers</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-lbl">Satisfaction</div></div>
+    </div>
+  </div>
+  <div class="hero-right fade" style="transition-delay:.15s">
+    <div class="profile-card">
+      <img src="bahati.png" alt="Bahati Okoth" class="profile-card-img">
+      <div class="profile-card-body">
+        <div class="profile-card-name">Bahati Okoth</div>
+        <div class="profile-card-role">IT Specialist</div>
+        <div class="profile-card-location">&#128205; Kisumu, Kenya</div>
+        <div class="avail-badge">Available for hire</div>
       </div>
     </div>
-    <div class="hero-right fade" style="transition-delay:.15s">
-      <div class="card profile-card">
-        <div class="profile-img-wrap"><img src="bahati.png" alt="Portrait of Bahati Okoth" class="profile-card-img" onerror="this.style.display='none'"></div>
-        <div class="profile-card-body">
-          <div class="profile-card-name">Bahati Okoth</div>
-          <div class="profile-card-role">IT Specialist</div>
-          <div class="profile-card-location">&#128205; Kisumu, Kenya</div>
-        </div>
-      </div>
-      <div class="mini-cards">
-        <div class="card mini-card"><span>&#127760;</span><div>Networking</div></div>
-        <div class="card mini-card"><span>&#128274;</span><div>Cybersecurity</div></div>
-        <div class="card mini-card"><span>&#128187;</span><div>PC Repair</div></div>
-      </div>
+    <div class="mini-cards">
+      <div class="mini-card"><span class="mini-card-icon">&#127760;</span><div class="mini-card-label">Networking</div></div>
+      <div class="mini-card"><span class="mini-card-icon">&#128274;</span><div class="mini-card-label">Cybersecurity</div></div>
+      <div class="mini-card"><span class="mini-card-icon">&#128187;</span><div class="mini-card-label">PC Repair</div></div>
     </div>
   </div>
 </section>
+
+<div class="divider"></div>
 
 <!-- SERVICES -->
 <section id="services">
-  <div class="wrap">
-    <div class="sec-head fade"><div class="sec-tag">What I offer</div><h2>Professional services</h2></div>
-    <div class="services-grid">
-      <div class="card svc big fade">
-        <span class="svc-num">01</span>
-        <div class="svc-icon">&#127760;</div>
+  <div class="section-wrap">
+    <div class="fade"><div class="sec-tag">What I offer</div><h2>Professional Services</h2></div>
+    <div class="services-grid fade">
+      <div class="svc hero-svc">
+        <div class="svc-num">01</div>
+        <span class="svc-icon">&#127760;</span>
         <h3>Network Design &amp; Setup</h3>
-        <p>End-to-end network installation for homes and enterprises: structured cabling, routers, switches, VLANs, and Wi-Fi optimized for performance and reliability.</p>
+        <p>End-to-end network installation for homes and enterprises — structured cabling, routers, switches, VLANs, and Wi-Fi optimized for performance and reliability.</p>
       </div>
-      <div class="card svc fade">
-        <span class="svc-num">02</span>
-        <div class="svc-icon">&#128274;</div>
+      <div class="svc">
+        <div class="svc-num">02</div>
+        <span class="svc-icon">&#128274;</span>
         <h3>Security Audit</h3>
         <p>Full vulnerability assessment and a clear remediation roadmap to keep your systems protected.</p>
       </div>
-      <div class="card svc fade">
-        <span class="svc-num">03</span>
-        <div class="svc-icon">&#128187;</div>
+      <div class="svc">
+        <div class="svc-num">03</div>
+        <span class="svc-icon">&#128187;</span>
         <h3>PC Repair &amp; Maintenance</h3>
         <p>Hardware fixes, OS installations, virus removal, and routine upkeep for peak performance.</p>
       </div>
-      <div class="card svc fade">
-        <span class="svc-num">04</span>
-        <div class="svc-icon">&#9889;</div>
+      <div class="svc">
+        <div class="svc-num">04</div>
+        <span class="svc-icon">&#9889;</span>
         <h3>IT Support</h3>
-        <p>On-site and remote helpdesk support: troubleshooting, system admin, and user assistance.</p>
+        <p>On-site and remote helpdesk support — troubleshooting, system admin, and user assistance.</p>
       </div>
-      <div class="card svc fade">
-        <span class="svc-num">05</span>
-        <div class="svc-icon">&#128190;</div>
+      <div class="svc">
+        <div class="svc-num">05</div>
+        <span class="svc-icon">&#128190;</span>
         <h3>Data Backup &amp; Recovery</h3>
         <p>Automated backup solutions and emergency data recovery from failed or corrupted systems.</p>
       </div>
-      <div class="card svc big fade">
-        <span class="svc-num">06</span>
-        <div class="svc-icon">&#128247;</div>
+      <div class="svc">
+        <div class="svc-num">06</div>
+        <span class="svc-icon">&#128247;</span>
         <h3>CCTV &amp; Surveillance</h3>
-        <p>IP camera and NVR system installation for comprehensive home and business security, with remote viewing set up on your phone.</p>
+        <p>IP camera and NVR system installation for comprehensive home and business security.</p>
       </div>
     </div>
   </div>
 </section>
+
+<div class="divider"></div>
+
+<!-- PACKAGES & PRICING -->
+<section id="packages">
+  <div class="section-wrap">
+    <div class="fade">
+      <div class="sec-tag">Pricing</div>
+      <h2>Packages &amp; how it works</h2>
+      <p class="pkg-lead">Every job is different, so prices depend on the size of the site and the equipment. Tell me what you need and I'll send a clear quote.</p>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg fade">
+        <div class="pkg-ic">&#128246;</div>
+        <h3>Home &amp; Small-Office Wi-Fi</h3>
+        <p>Reliable internet coverage for your home or small office.</p>
+        <ul><li>Router and Wi-Fi setup</li><li>Coverage and speed optimisation</li><li>Secure access for your devices</li></ul>
+        <!-- EDIT PRICE: replace the text below, e.g. From KSh 5,000 -->
+        <div class="pkg-price">Price on request</div>
+        <a class="pkg-btn" href="https://wa.me/254790563477" data-wa-service="Home & small-office Wi-Fi" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
+      </div>
+      <div class="pkg fade">
+        <div class="pkg-ic">&#128247;</div>
+        <h3>CCTV Installation</h3>
+        <p>Camera systems for homes, shops and businesses.</p>
+        <ul><li>IP camera and NVR/DVR installation</li><li>Remote viewing and monitoring set up</li><li>Configuration and handover</li></ul>
+        <!-- EDIT PRICE: replace the text below, e.g. From KSh 25,000 -->
+        <div class="pkg-price">Price on request</div>
+        <a class="pkg-btn" href="https://wa.me/254790563477" data-wa-service="CCTV installation" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
+      </div>
+      <div class="pkg fade">
+        <div class="pkg-ic">&#127970;</div>
+        <h3>Business &amp; Office IT</h3>
+        <p>Networks and support for offices and organizations.</p>
+        <ul><li>Structured cabling, switches and routers</li><li>VLANs and firewall</li><li>Backups and ongoing IT support</li></ul>
+        <!-- EDIT PRICE: replace the text below -->
+        <div class="pkg-price">Price on request</div>
+        <a class="pkg-btn" href="https://wa.me/254790563477" data-wa-service="Business & office IT" target="_blank" rel="noopener">Get a quote on WhatsApp</a>
+      </div>
+    </div>
+    <div class="steps fade">
+      <div class="step"><div class="step-n">1</div><div><b>Tell me what you need</b><span>Message me on WhatsApp or use the contact form.</span></div></div>
+      <div class="step"><div class="step-n">2</div><div><b>Assessment &amp; quote</b><span>I review your setup and send a clear quote.</span></div></div>
+      <div class="step"><div class="step-n">3</div><div><b>Installation &amp; handover</b><span>I install, test and show you how everything works.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- AI & AUTOMATION -->
+<section id="ai">
+  <div class="section-wrap">
+    <div class="ai-head fade">
+      <div class="sec-tag">AI &amp; Automation</div>
+      <h2>Putting AI to work for your business</h2>
+      <p class="ai-lead">Practical, security-minded AI adoption for businesses and organizations — from choosing the right tools to training your team and automating routine work.</p>
+    </div>
+    <div class="ai-grid">
+      <div class="ai-card fade">
+        <div class="ai-ic">&#129302;</div>
+        <h3>AI Tools Setup &amp; Training</h3>
+        <p>Set up AI assistants and productivity tools for your team, with hands-on training so people use them confidently and effectively.</p>
+        <div class="tags"><span class="tag b">Setup</span><span class="tag b">Training</span></div>
+      </div>
+      <div class="ai-card fade">
+        <div class="ai-ic">&#9881;&#65039;</div>
+        <h3>Workflow Automation</h3>
+        <p>Automate repetitive tasks like reporting, data entry, notifications and file handling, so your team can focus on higher-value work.</p>
+        <div class="tags"><span class="tag b">Reporting</span><span class="tag b">Data entry</span></div>
+      </div>
+      <div class="ai-card fade">
+        <div class="ai-ic">&#128202;</div>
+        <h3>AI-Assisted Data &amp; Reporting</h3>
+        <p>Combine data collection, verification and analysis with AI tools to turn raw data into clear, actionable reports faster.</p>
+        <div class="tags"><span class="tag b">Analysis</span><span class="tag b">Insights</span></div>
+      </div>
+      <div class="ai-card fade">
+        <div class="ai-ic">&#128737;&#65039;</div>
+        <h3>Secure AI Adoption</h3>
+        <p>Practical guidance on data privacy, access control and safe-use policies, so your organization benefits from AI without exposing sensitive information.</p>
+        <div class="tags"><span class="tag b">Privacy</span><span class="tag b">Policies</span></div>
+      </div>
+    </div>
+    <div class="ai-cta fade">
+      <p>Not sure where AI could help in your organization? Describe your day-to-day workload and I'll suggest practical, low-risk places to start.</p>
+      <a href="#contact" data-service="AI &amp; automation">Talk about AI &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
 
 <!-- SKILLS -->
 <section id="skills">
-  <div class="wrap">
-    <div class="sec-head fade">
-      <div class="sec-tag">Expertise</div>
-      <h2>Core skills</h2>
-      <p>A diverse technical background built through real-world engagements with corporations, government-linked organizations, and community societies across Kenya.</p>
-    </div>
-    <div class="skills-grid">
-      <div class="card skill fade">
-        <div class="skill-top"><div class="sk-icon">&#127760;</div><div class="sk-name">Networking</div></div>
-        <div class="sk-desc">LAN/WAN, TCP/IP, DNS, DHCP, VPN, routing</div>
-        <div class="tags"><span class="tag b">Cisco</span><span class="tag b">VLANs</span><span class="tag b">VPN</span></div>
+  <div class="section-wrap">
+    <div class="skills-wrap">
+      <div class="fade">
+        <div class="sec-tag">Expertise</div>
+        <h2>Core Skills</h2>
+        <p style="font-size:15px;color:var(--muted);line-height:1.9;margin-top:1rem">A diverse technical background built through real-world engagements with corporations, government-linked organizations, and community societies across Kenya.</p>
       </div>
-      <div class="card skill fade">
-        <div class="skill-top"><div class="sk-icon">&#128274;</div><div class="sk-name">Cybersecurity</div></div>
-        <div class="sk-desc">Firewalls, threat analysis, encryption, audits</div>
-        <div class="tags"><span class="tag t">Firewall</span><span class="tag t">Audits</span><span class="tag t">Encryption</span></div>
-      </div>
-      <div class="card skill fade">
-        <div class="skill-top"><div class="sk-icon">&#128187;</div><div class="sk-name">Computer Repair</div></div>
-        <div class="sk-desc">Hardware, Windows/Linux, data recovery, upgrades</div>
-        <div class="tags"><span class="tag">Hardware</span><span class="tag">Windows</span><span class="tag">Linux</span></div>
-      </div>
-      <div class="card skill fade">
-        <div class="skill-top"><div class="sk-icon">&#9729;</div><div class="sk-name">Systems Administration</div></div>
-        <div class="sk-desc">Server setup, user management, patch management</div>
-        <div class="tags"><span class="tag b">Active Directory</span><span class="tag b">Backup</span></div>
-      </div>
-      <div class="card skill fade">
-        <div class="skill-top"><div class="sk-icon">&#128202;</div><div class="sk-name">Data Management</div></div>
-        <div class="sk-desc">Collection, verification, analysis, reporting</div>
-        <div class="tags"><span class="tag t">Analysis</span><span class="tag t">Reporting</span></div>
-      </div>
-      <div class="card skill fade">
-        <div class="skill-top"><div class="sk-icon">&#128225;</div><div class="sk-name">CCTV &amp; Surveillance</div></div>
-        <div class="sk-desc">IP cameras, NVR/DVR setup, remote monitoring</div>
-        <div class="tags"><span class="tag">Installation</span><span class="tag">Config</span></div>
+      <div class="skill-items">
+        <div class="skill-item fade">
+          <span class="sk-icon">&#127760;</span>
+          <div><div class="sk-name">Networking</div><div class="sk-desc">LAN/WAN, TCP/IP, DNS, DHCP, VPN, routing</div></div>
+          <div class="sk-tags"><span class="sk-tag">Cisco</span><span class="sk-tag">VLANs</span><span class="sk-tag">VPN</span></div>
+        </div>
+        <div class="skill-item fade">
+          <span class="sk-icon">&#128274;</span>
+          <div><div class="sk-name">Cybersecurity</div><div class="sk-desc">Firewalls, threat analysis, encryption, audits</div></div>
+          <div class="sk-tags"><span class="sk-tag t">Firewall</span><span class="sk-tag t">Audits</span><span class="sk-tag t">Encryption</span></div>
+        </div>
+        <div class="skill-item fade">
+          <span class="sk-icon">&#128187;</span>
+          <div><div class="sk-name">Computer Repair</div><div class="sk-desc">Hardware, Windows/Linux, data recovery, upgrades</div></div>
+          <div class="sk-tags"><span class="sk-tag w">Hardware</span><span class="sk-tag w">Windows</span><span class="sk-tag w">Linux</span></div>
+        </div>
+        <div class="skill-item fade">
+          <span class="sk-icon">&#9729;</span>
+          <div><div class="sk-name">Systems Administration</div><div class="sk-desc">Server setup, user management, patch management</div></div>
+          <div class="sk-tags"><span class="sk-tag">Active Directory</span><span class="sk-tag">Backup</span></div>
+        </div>
+        <div class="skill-item fade">
+          <span class="sk-icon">&#128202;</span>
+          <div><div class="sk-name">Data Management</div><div class="sk-desc">Collection, verification, analysis, reporting</div></div>
+          <div class="sk-tags"><span class="sk-tag t">Analysis</span><span class="sk-tag t">Reporting</span></div>
+        </div>
+        <div class="skill-item fade">
+          <span class="sk-icon">&#128225;</span>
+          <div><div class="sk-name">CCTV &amp; Surveillance</div><div class="sk-desc">IP cameras, NVR/DVR setup, remote monitoring</div></div>
+          <div class="sk-tags"><span class="sk-tag w">Installation</span><span class="sk-tag w">Config</span></div>
+        </div>
+        <div class="skill-item fade">
+          <span class="sk-icon">&#129302;</span>
+          <div><div class="sk-name">AI &amp; Automation</div><div class="sk-desc">AI tools, workflow automation, secure adoption</div></div>
+          <div class="sk-tags"><span class="sk-tag t">AI tools</span><span class="sk-tag t">Automation</span></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<div class="divider"></div>
+
 <!-- EXPERIENCE -->
 <section id="experience">
-  <div class="wrap">
-    <div class="sec-head fade"><div class="sec-tag">Work history</div><h2>Professional experience</h2></div>
-    <div class="timeline">
-      <div class="card tl-card fade">
-        <div class="tl-icon">&#127758;</div>
+  <div class="section-wrap">
+    <div class="fade"><div class="sec-tag">Work History</div><h2>Professional Experience</h2></div>
+    <div class="exp-wrap">
+      <div class="exp-card fade">
+        <div class="exp-icon-wrap">
+          <div class="exp-icon">&#127758;</div>
+          <div class="exp-line2"></div>
+        </div>
         <div>
-          <div class="tl-top">
-            <div><div class="tl-role">County IT Assistant</div><div class="tl-co">Abt Global</div></div>
-            <div class="tl-dur">4.5 years</div>
+          <div class="exp-top">
+            <div><div class="exp-role">County IT Assistant</div><div class="exp-co">Abt Global</div></div>
+            <div class="exp-dur">4.5 Years</div>
           </div>
-          <p class="tl-desc">Provided IT support and systems management at county level: maintaining network infrastructure, supporting end users, managing data systems, and ensuring smooth day-to-day technology operations across the organization.</p>
+          <p class="exp-desc">Provided IT support and systems management at county level — maintaining network infrastructure, supporting end users, managing data systems, and ensuring smooth day-to-day technology operations across the organization.</p>
           <div class="tags"><span class="tag">IT Support</span><span class="tag">Networking</span><span class="tag">Data Management</span><span class="tag">Systems Admin</span></div>
         </div>
       </div>
-      <div class="card tl-card fade">
-        <div class="tl-icon">&#127981;</div>
+      <div class="exp-card fade">
+        <div class="exp-icon-wrap">
+          <div class="exp-icon">&#127981;</div>
+          <div class="exp-line2"></div>
+        </div>
         <div>
-          <div class="tl-top">
-            <div><div class="tl-role">IT Consultant</div><div class="tl-co">Kibos Sugar Company</div></div>
-            <div class="tl-dur">1 year</div>
+          <div class="exp-top">
+            <div><div class="exp-role">IT Consultant</div><div class="exp-co">Kibos Sugar Company</div></div>
+            <div class="exp-dur">1 Year</div>
           </div>
-          <p class="tl-desc">Served as IT Consultant overseeing network infrastructure, managing databases, providing technical guidance, and implementing IT solutions to support business operations across the facility.</p>
+          <p class="exp-desc">Served as IT Consultant overseeing network infrastructure, managing databases, providing technical guidance, and implementing IT solutions to support business operations across the facility.</p>
           <div class="tags"><span class="tag">IT Consulting</span><span class="tag">Network Management</span><span class="tag">Database Admin</span><span class="tag">Technical Support</span></div>
         </div>
       </div>
@@ -472,127 +775,179 @@ footer p{font-size:13px;color:var(--muted);margin-top:2px}
   </div>
 </section>
 
+<div class="divider"></div>
+
 <!-- EDUCATION -->
 <section id="education">
-  <div class="wrap" style="padding-top:0">
-    <div class="sec-head fade"><div class="sec-tag">Education</div><h2>Academic background</h2></div>
-    <div class="timeline">
-      <div class="card tl-card fade">
-        <div class="tl-icon">&#127891;</div>
+  <div class="section-wrap">
+    <div class="fade"><div class="sec-tag">Education</div><h2>Academic Background</h2></div>
+    <div class="exp-wrap">
+      <div class="exp-card fade">
+        <div class="exp-icon-wrap">
+          <div class="exp-icon">🎓</div>
+          <div class="exp-line2"></div>
+        </div>
         <div>
-          <div class="tl-top">
+          <div class="exp-top">
             <div>
-              <div class="tl-role">Bachelor of Science in Information Sciences</div>
-              <div class="tl-co">Garissa University &mdash; Specialization in Information Technology</div>
+              <div class="exp-role">Bachelor of Science in Information Sciences</div>
+              <div class="exp-co">Garissa University &mdash; Specialization in Information Technology</div>
             </div>
-            <div class="tl-dur">Graduated March 2021</div>
+            <div class="exp-dur">Graduated March 2021</div>
           </div>
-          <p class="tl-desc">Completed a Bachelor of Science degree in Information Sciences with a specialization in Information Technology, covering networking, database management, systems analysis, cybersecurity fundamentals, and information systems design.</p>
+          <p class="exp-desc">Completed a Bachelor of Science degree in Information Sciences with a specialization in Information Technology — covering networking, database management, systems analysis, cybersecurity fundamentals, and information systems design.</p>
           <div class="tags">
-            <span class="tag">Networking</span><span class="tag">Database Management</span><span class="tag">Cybersecurity</span><span class="tag">Systems Analysis</span><span class="tag">Information Systems</span>
+            <span class="tag">Networking</span>
+            <span class="tag">Database Management</span>
+            <span class="tag">Cybersecurity</span>
+            <span class="tag">Systems Analysis</span>
+            <span class="tag">Information Systems</span>
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
+
+<div class="divider"></div>
 
 <!-- CERTIFICATIONS -->
 <section id="certifications">
-  <div class="wrap">
-    <div class="sec-head fade"><div class="sec-tag">Qualifications</div><h2>Certifications</h2></div>
+  <div class="section-wrap">
+    <div class="fade"><div class="sec-tag">Qualifications</div><h2>Certifications</h2></div>
     <div class="cert-grid">
-      <div class="card cert-card fade">
+
+      <div class="cert-card fade">
         <div class="cert-logo">&#127758;</div>
-        <div>
-          <div class="cert-status">In progress</div>
+        <div class="cert-body">
+          <div class="cert-status in-progress">In Progress</div>
           <div class="cert-name">Cisco CCNA</div>
           <div class="cert-issuer">Cisco Systems</div>
-          <p class="cert-desc">Cisco Certified Network Associate, covering networking fundamentals, IP connectivity, IP services, security fundamentals, and automation. Strong hands-on knowledge backed by 5+ years of real-world networking experience.</p>
-          <div class="tags"><span class="tag">Routing &amp; Switching</span><span class="tag">Network Security</span><span class="tag">IP Services</span><span class="tag">Automation</span></div>
+          <p class="cert-desc">Cisco Certified Network Associate — covering networking fundamentals, IP connectivity, IP services, security fundamentals, and automation. Strong hands-on knowledge backed by 5+ years of real-world networking experience.</p>
+          <div class="tags">
+            <span class="tag">Routing &amp; Switching</span>
+            <span class="tag">Network Security</span>
+            <span class="tag">IP Services</span>
+            <span class="tag">Automation</span>
+          </div>
         </div>
       </div>
-      <div class="card cert-card fade">
+
+      <div class="cert-card fade">
         <div class="cert-logo">&#128737;</div>
-        <div>
-          <div class="cert-status">In progress</div>
+        <div class="cert-body">
+          <div class="cert-status in-progress">In Progress</div>
           <div class="cert-name">CompTIA Security+</div>
           <div class="cert-issuer">CompTIA</div>
           <p class="cert-desc">Industry-standard cybersecurity certification covering threat analysis, cryptography, network security, identity management, and risk management. Globally recognised by organizations and government agencies.</p>
-          <div class="tags"><span class="tag">Threat Analysis</span><span class="tag">Cryptography</span><span class="tag">Risk Management</span><span class="tag">Network Security</span></div>
+          <div class="tags">
+            <span class="tag">Threat Analysis</span>
+            <span class="tag">Cryptography</span>
+            <span class="tag">Risk Management</span>
+            <span class="tag">Network Security</span>
+          </div>
         </div>
       </div>
+
     </div>
-    <div class="cert-note fade">&#128161; Both certifications are actively being pursued, with completion expected soon. Current work experience directly supports and reinforces the knowledge required for both exams.</div>
+    <div class="cert-note fade">&#128161; Both certifications are actively being pursued — completion expected soon. Current work experience directly supports and reinforces the knowledge required for both exams.</div>
   </div>
 </section>
+
+<div class="divider"></div>
 
 <!-- PROJECTS -->
 <section id="projects">
-  <div class="wrap">
-    <div class="sec-head fade"><div class="sec-tag">Portfolio</div><h2>Featured work</h2></div>
+  <div class="section-wrap">
+    <div class="fade"><div class="sec-tag">Portfolio</div><h2>Featured Work</h2></div>
     <div class="proj-grid">
-      <div class="card proj wide fade">
+      <div class="proj wide fade">
         <div class="proj-num">01</div>
         <span class="proj-cat">Networking</span>
         <h3>Enterprise Network — Sugar Company</h3>
-        <p>Designed and deployed a full network infrastructure for a large sugar company, covering multiple departments with structured cabling, switches, routers, and secure internal communication across the entire facility.</p>
+        <p>Designed and deployed a full network infrastructure for a large sugar company — covering multiple departments with structured cabling, switches, routers, and secure internal communication across the entire facility.</p>
         <div class="tags"><span class="tag">LAN/WAN</span><span class="tag">Structured cabling</span><span class="tag">Routing &amp; switching</span><span class="tag">Firewall</span></div>
       </div>
-      <div class="card proj fade">
+      <div class="proj fade">
         <div class="proj-num">02</div>
         <span class="proj-cat">Networking</span>
         <h3>Network Setup for Societies</h3>
-        <p>Built and configured network infrastructure for multiple societies, enabling reliable connectivity, shared resources, and secure access for staff and members.</p>
+        <p>Built and configured network infrastructure for multiple societies — enabling reliable connectivity, shared resources, and secure access for staff and members.</p>
         <div class="tags"><span class="tag">Wi-Fi setup</span><span class="tag">Network config</span><span class="tag">LAN</span></div>
       </div>
-      <div class="card proj fade">
+      <div class="proj fade">
         <div class="proj-num">03</div>
         <span class="proj-cat">PC Repair</span>
         <h3>Computer Repair for Organizations</h3>
-        <p>Hardware and software repair services for multiple organizations: diagnosing faults, replacing components, reinstalling operating systems, and restoring machines to full working condition.</p>
+        <p>Hardware and software repair services for multiple organizations — diagnosing faults, replacing components, reinstalling operating systems, and restoring machines to full working condition.</p>
         <div class="tags"><span class="tag">Hardware repair</span><span class="tag">OS installation</span><span class="tag">Maintenance</span></div>
       </div>
-      <div class="card proj fade">
+      <div class="proj fade">
         <div class="proj-num">04</div>
         <span class="proj-cat">Data Management</span>
         <h3>Data Collection, Verification &amp; Analysis</h3>
-        <p>End-to-end data workflows for organizations: collecting field data, verifying accuracy, and performing analysis to generate actionable reports and insights.</p>
+        <p>End-to-end data workflows for organizations — collecting field data, verifying accuracy, and performing analysis to generate actionable reports and insights.</p>
         <div class="tags"><span class="tag">Data collection</span><span class="tag">Verification</span><span class="tag">Analysis</span></div>
       </div>
-      <div class="card proj fade">
+      <div class="proj wide fade">
         <div class="proj-num">05</div>
         <span class="proj-cat">Database Management</span>
         <h3>Database Management — Sugar Companies &amp; Schools</h3>
-        <p>Managed and maintained databases for sugar companies and schools: data entry, integrity checks, user access management, backups, and reports to support daily operations and decision making.</p>
-        <div class="tags"><span class="tag">Database admin</span><span class="tag">Data integrity</span><span class="tag">Backup &amp; recovery</span><span class="tag">Reporting</span></div>
+        <p>Managed and maintained databases for sugar companies and schools — handling data entry, integrity checks, user access management, backups, and generating reports to support day-to-day operations and decision making.</p>
+        <div class="tags"><span class="tag">Database admin</span><span class="tag">Data integrity</span><span class="tag">Backup &amp; recovery</span><span class="tag">Reporting</span><span class="tag">Access management</span></div>
       </div>
     </div>
   </div>
 </section>
 
+<div class="divider"></div>
+
+<!-- PROOF: REAL WORK & CLIENT FEEDBACK
+     This section stays hidden until you add your OWN photos and REAL client comments.
+     1) Put your photos in a folder called "work" next to index.html (e.g. work/cctv-1.jpg).
+     2) Replace the example text below with real captions and real client words (with their permission).
+     3) Delete the word  hidden  from the <section> line. Optionally add a nav link to #proof.
+-->
+<section id="proof" hidden>
+  <div class="section-wrap">
+    <div class="fade"><div class="sec-tag">Proof</div><h2>Recent work &amp; client feedback</h2></div>
+    <div class="quotes">
+      <blockquote class="quote fade"><p>&ldquo;Replace with a real client comment.&rdquo;</p><cite>Client name, business or place</cite></blockquote>
+      <blockquote class="quote fade"><p>&ldquo;Replace with a real client comment.&rdquo;</p><cite>Client name, business or place</cite></blockquote>
+      <blockquote class="quote fade"><p>&ldquo;Replace with a real client comment.&rdquo;</p><cite>Client name, business or place</cite></blockquote>
+    </div>
+    <div class="gallery">
+      <figure class="fade"><img loading="lazy" src="work/cctv-1.jpg" alt="Describe the real installation"><figcaption>Short caption: place and type of job</figcaption></figure>
+      <figure class="fade"><img loading="lazy" src="work/network-1.jpg" alt="Describe the real installation"><figcaption>Short caption: place and type of job</figcaption></figure>
+      <figure class="fade"><img loading="lazy" src="work/repair-1.jpg" alt="Describe the real job"><figcaption>Short caption: place and type of job</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
 <!-- CONTACT -->
 <section id="contact">
-  <div class="wrap">
+  <div class="section-wrap">
     <div class="contact-grid">
       <div class="fade">
-        <div class="sec-tag">Get in touch</div>
-        <h2>Let's work together</h2>
-        <p class="contact-intro">Whether you need a network built from scratch, a security audit, or a broken machine fixed, I'm here to help. Based in Kisumu, available on-site and remotely across Kenya.</p>
+        <div class="sec-tag">Get in Touch</div>
+        <h2>Let's Work Together</h2>
+        <p class="contact-intro">Whether you need a network built from scratch, a security audit, or a broken machine fixed — I'm here to help. Based in Kisumu, available on-site and remotely across Kenya.</p>
         <div class="contact-info">
-          <div class="card ci"><div class="ci-ic">&#9993;</div><div><div class="ci-lbl">Email</div><div class="ci-val">okoth.bahati@gmail.com</div></div></div>
-          <div class="card ci"><div class="ci-ic">&#128205;</div><div><div class="ci-lbl">Location</div><div class="ci-val">Kisumu, Kenya</div></div></div>
-          <div class="card ci"><div class="ci-ic">&#9889;</div><div><div class="ci-lbl">Response time</div><div class="ci-val">Within 24 hours</div></div></div>
+          <div class="ci"><div class="ci-ic">&#9993;</div><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:okoth.bahati@gmail.com">okoth.bahati@gmail.com</a></div></div></div>
+          <div class="ci"><div class="ci-ic">&#128222;</div><div><div class="ci-lbl">WhatsApp / Call</div><div class="ci-val"><a href="tel:+254790563477">+254 790 563 477</a> &middot; <a href="https://wa.me/254790563477" data-wa="Hello Bahati, I found your website and I'd like to ask about your IT services." target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+          <div class="ci"><div class="ci-ic">&#128205;</div><div><div class="ci-lbl">Location</div><div class="ci-val">Kisumu, Kenya</div></div></div>
+          <div class="ci"><div class="ci-ic">&#9889;</div><div><div class="ci-lbl">Response time</div><div class="ci-val">Within 24 hours</div></div></div>
         </div>
       </div>
-
-      <form class="card form-box fade" id="contactForm" novalidate>
-        <h3>Send a message</h3>
+      <div class="form-box fade">
+        <h3>Send a Message</h3>
         <p>Fill in the form and I'll get back to you shortly.</p>
-        <div class="fg"><label class="fl" for="f-name">Full name</label><input id="f-name" name="name" type="text" class="fi" placeholder="e.g. John Kamau" autocomplete="name" required></div>
-        <div class="fg"><label class="fl" for="f-email">Email address</label><input id="f-email" name="email" type="email" class="fi" placeholder="you@example.com" autocomplete="email" required></div>
-        <div class="fg"><label class="fl" for="f-service">Service needed</label>
-          <select id="f-service" name="service" class="fi" required>
+        <div class="fg"><label class="fl">Full name</label><input type="text" class="fi" placeholder="e.g. John Kamau"></div>
+        <div class="fg"><label class="fl">Email address</label><input type="email" class="fi" placeholder="you@example.com"></div>
+        <div class="fg"><label class="fl">Service needed</label>
+          <select class="fi" id="serviceSel">
             <option value="" disabled selected>Select a service&#8230;</option>
             <option>Network design &amp; setup</option>
             <option>Security audit</option>
@@ -602,147 +957,418 @@ footer p{font-size:13px;color:var(--muted);margin-top:2px}
             <option>CCTV &amp; surveillance</option>
             <option>Database management</option>
             <option>Data collection &amp; analysis</option>
+            <option>AI &amp; automation</option>
             <option>Other</option>
           </select>
         </div>
-        <div class="fg"><label class="fl" for="f-message">Message</label><textarea id="f-message" name="message" class="fi" placeholder="Tell me about your project or issue&#8230;" required></textarea></div>
-        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn btn-primary fsub" type="submit" id="submitBtn">Send message &rarr;</button>
-        <div class="fstatus" id="formStatus" role="status" aria-live="polite"></div>
-      </form>
+        <div class="fg"><label class="fl">Message</label><textarea class="fi" id="msgBox" placeholder="Tell me about your project or issue&#8230;"></textarea>
+          <div class="ai-suggest" id="aiSuggest" hidden aria-live="polite"><span class="spark">&#10022;</span><span>Looks like you need <b id="aiSuggestName"></b></span><button type="button" id="aiSuggestBtn">Use this</button></div>
+        </div>
+        <button class="fsub" onclick="handleSubmit(this)">Send Message &#8594;</button>
+        <div class="fsuccess" id="formSuccess">&#10003; Message sent! I'll be in touch within 24 hours.</div>
+      </div>
     </div>
   </div>
 </section>
-</main>
 
 <footer>
   <div class="foot-inner">
-    <div>
+    <div class="foot-col foot-about">
       <div class="foot-brand">Bahati Okoth</div>
-      <p>&#169; 2026 &middot; IT Specialist &middot; Kisumu, Kenya</p>
+      <p class="foot-tag">IT Specialist in Kisumu: networks, CCTV, cybersecurity, computer repair and IT support.</p>
+      <div class="foot-socials">
+    <!-- LinkedIn -->
+    <a href="https://linkedin.com/in/bahati-okoth" target="_blank" rel="noopener" class="soc-btn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+    <!-- Facebook -->
+    <a href="https://facebook.com/Bahati-Solomon-Okoth" target="_blank" rel="noopener" class="soc-btn" title="Facebook">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+    </a>
+    <!-- WhatsApp -->
+    <a href="https://wa.me/254790563477" target="_blank" rel="noopener" class="soc-btn" title="WhatsApp" style="background:rgba(37,211,102,0.15);border-color:rgba(37,211,102,0.3)">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="fill:#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+  </div>
     </div>
-    <div class="foot-socials">
-      <a href="https://linkedin.com/in/bahati-okoth" target="_blank" rel="noopener" class="soc-btn" title="LinkedIn" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-      </a>
-      <a href="https://facebook.com/Bahati-Solomon-Okoth" target="_blank" rel="noopener" class="soc-btn" title="Facebook" aria-label="Facebook">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      </a>
-      <a href="https://wa.me/254790563477" target="_blank" rel="noopener" class="soc-btn wa" title="WhatsApp" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-      </a>
+    <div class="foot-col">
+      <h4>Quick links</h4>
+      <a class="fl-link" href="#services">Services</a>
+      <a class="fl-link" href="#packages">Pricing</a>
+      <a class="fl-link" href="#ai">AI &amp; Automation</a>
+      <a class="fl-link" href="#experience">Experience</a>
+      <a class="fl-link" href="#certifications">Certifications</a>
+      <a class="fl-link" href="#projects">Work</a>
+      <a class="fl-link" href="#contact">Contact</a>
     </div>
-    <div class="foot-avail">Available for hire</div>
+    <div class="foot-col">
+      <h4>Get in touch</h4>
+      <a class="foot-wa" href="https://wa.me/254790563477" data-wa="Hello Bahati, I found your website and I'd like to ask about your IT services." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>Chat on WhatsApp</a>
+      <div class="foot-line"><a href="tel:+254790563477">+254 790 563 477</a></div>
+      <div class="foot-line"><a href="mailto:okoth.bahati@gmail.com">okoth.bahati@gmail.com</a></div>
+      <div class="foot-line">Kisumu, Kenya &middot; on-site and remote across Kenya</div>
+      <div class="foot-avail">Taking new projects</div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>&#169; 2026 &middot; IT Specialist &middot; Kisumu, Kenya</p>
+    <a href="#hero" class="to-top-link">Back to top &#8593;</a>
   </div>
 </footer>
 
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<a class="wa-fab" href="https://wa.me/254790563477" data-wa="Hello Bahati, I found your website and I'd like to ask about your IT services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
+
+<!-- SITE ASSISTANT -->
+<button class="chat-fab" id="chatFab" type="button" aria-label="Open site assistant" aria-expanded="false" aria-controls="chatPanel">
+  <span class="fab-ic">&#10022;</span><span class="fab-text">Ask the assistant</span>
+</button>
+<div class="chat" id="chatPanel" role="dialog" aria-label="Site assistant">
+  <div class="chat-head">
+    <div class="chat-av">AI</div>
+    <div><div class="chat-title">Site Assistant</div><div class="chat-sub">Ask about Bahati's services</div></div>
+    <button class="chat-x" id="chatClose" type="button" aria-label="Close assistant">&#x2715;</button>
+  </div>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chips" id="chatChips"></div>
+  <form class="chat-form" id="chatForm" autocomplete="off">
+    <input type="text" id="chatInput" placeholder="Ask about services, experience, contact…" aria-label="Your question" maxlength="200">
+    <button type="submit" aria-label="Send">&#10148;</button>
+  </form>
+  <div class="chat-note">Automated answers based on this website. For quotes, message Bahati directly.</div>
+</div>
+
 <script>
-/* ── Theme (respects system preference, remembers choice when storage is available) ── */
+/* ───────── Theme & menu ───────── */
+function toggleTheme(){
+  var root=document.documentElement;
+  var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+  root.setAttribute("data-theme",next);
+  try{localStorage.setItem("theme",next)}catch(e){}
+  if(window.__netColors)window.__netColors();
+}
+function toggleMenu(btn){btn.classList.toggle("open");document.getElementById("mobileMenu").classList.toggle("open");document.body.style.overflow=document.getElementById("mobileMenu").classList.contains("open")?"hidden":""}
+function closeMenu(){document.querySelector(".hamburger").classList.remove("open");document.getElementById("mobileMenu").classList.remove("open");document.body.style.overflow=""}
+
+var REDUCE=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ───────── Contact form (clears itself after a successful send) ───────── */
+var successTimer;
+async function handleSubmit(btn){
+  const box=btn.closest(".form-box");
+  const inputs=box.querySelectorAll(".fi");
+  let valid=true;
+  inputs.forEach(i=>{if(!i.value.trim()){i.style.borderColor="rgba(255,100,100,0.6)";valid=false}else{i.style.borderColor=""}});
+  if(!valid)return;
+  const [name,email,service,message]=Array.from(inputs).map(i=>i.value);
+  btn.textContent="Sending…";btn.disabled=true;
+  try{
+    const res=await fetch("https://formspree.io/f/xwvyvkaj",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({name,email,service,message})});
+    if(res.ok){
+      inputs.forEach(i=>{i.value="";i.style.borderColor=""});
+      const sel=box.querySelector("select");if(sel)sel.selectedIndex=0;
+      var hint=document.getElementById("aiSuggest");if(hint)hint.hidden=true;
+      btn.textContent="Send Message →";btn.disabled=false;
+      const ok=document.getElementById("formSuccess");
+      ok.style.display="block";
+      clearTimeout(successTimer);
+      successTimer=setTimeout(()=>{ok.style.display="none"},7000);
+    }
+    else{btn.textContent="Send Message →";btn.disabled=false;alert("Something went wrong. Please try again.");}
+  }catch(e){btn.textContent="Send Message →";btn.disabled=false;alert("Network error. Please try again.");}
+}
+
+/* ───────── Keyword matcher (used by the form hint and the assistant) ───────── */
+function tokens(s){return s.toLowerCase().replace(/[^a-z0-9&+\s]/g," ").split(/\s+/).filter(Boolean)}
+function score(text,kws){
+  var low=" "+text.toLowerCase().replace(/[^a-z0-9&+\s]/g," ").replace(/\s+/g," ")+" ";
+  var tk=tokens(text),s=0;
+  kws.forEach(function(k){
+    if(k.indexOf(" ")>-1){ if(low.indexOf(" "+k)>-1)s+=2; }
+    else if(tk.some(function(t){return t===k||(k.length>=5&&t.indexOf(k)===0)}))s+=1;
+  });
+  return s;
+}
+
+/* ───────── Smarter contact form: suggests a service from what is typed ───────── */
 (function(){
-  var root=document.documentElement,saved=null;
-  try{saved=localStorage.getItem("theme")}catch(e){}
-  var prefersDark=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;
-  root.setAttribute("data-theme",saved||(prefersDark?"dark":"light"));
-  document.getElementById("themeBtn").addEventListener("click",function(){
-    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
-    root.setAttribute("data-theme",next);
-    try{localStorage.setItem("theme",next)}catch(e){}
+  var MAP=[
+    ["Network design & setup",["wifi","wi-fi","network","router","switch","cabling","lan","vlan","internet","access point","structured"]],
+    ["Security audit",["security","audit","vulnerability","firewall","hacked","breach","malware","phishing","penetration"]],
+    ["PC repair & maintenance",["laptop","pc","computer","repair","screen","slow","virus","windows","install","keyboard","battery","reformat"]],
+    ["IT support",["support","helpdesk","printer","troubleshoot","server","email setup","users","office it"]],
+    ["Data backup & recovery",["backup","recover","recovery","lost files","deleted","restore","corrupted","hard drive"]],
+    ["CCTV & surveillance",["cctv","camera","cameras","surveillance","nvr","dvr","monitoring"]],
+    ["Database management",["database","sql","records","student records","school system"]],
+    ["Data collection & analysis",["survey","data collection","analysis","analyse","analyze","excel","dashboard","reports"]],
+    ["AI & automation",["ai","automation","automate","chatbot","workflow","artificial intelligence","gpt","machine learning"]]
+  ];
+  var box=document.getElementById("msgBox"),sel=document.getElementById("serviceSel"),hint=document.getElementById("aiSuggest"),
+      nameEl=document.getElementById("aiSuggestName"),btn=document.getElementById("aiSuggestBtn"),best=null,timer;
+  if(!box||!sel)return;
+  function run(){
+    var text=box.value;best=null;
+    if(text.trim().length<6){hint.hidden=true;return}
+    var top=0;MAP.forEach(function(m){var s=score(text,m[1]);if(s>top){top=s;best=m[0]}});
+    if(best&&sel.value!==best){nameEl.textContent=best;hint.hidden=false}else{hint.hidden=true}
+  }
+  box.addEventListener("input",function(){clearTimeout(timer);timer=setTimeout(run,250)});
+  sel.addEventListener("change",run);
+  btn.addEventListener("click",function(){
+    if(!best)return;
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===best){sel.selectedIndex=i;break}}
+    sel.style.borderColor="";hint.hidden=true;
+  });
+  /* links such as "Talk about AI" can pre-select a service */
+  document.querySelectorAll("a[data-service]").forEach(function(a){
+    a.addEventListener("click",function(){
+      var want=a.getAttribute("data-service").replace(/&amp;/g,"&");
+      for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===want){sel.selectedIndex=i;break}}
+    });
   });
 })();
 
-/* ── Mobile menu ── */
-var menu=document.getElementById("mobileMenu"),menuBtn=document.getElementById("menuBtn");
-function openMenu(){menu.classList.add("open");menuBtn.setAttribute("aria-expanded","true");document.body.style.overflow="hidden"}
-function closeMenu(){menu.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");document.body.style.overflow=""}
-menuBtn.addEventListener("click",openMenu);
-document.getElementById("closeBtn").addEventListener("click",closeMenu);
-menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",closeMenu)});
-document.addEventListener("keydown",function(e){if(e.key==="Escape")closeMenu()});
-
-/* ── Scroll progress + active nav link ── */
-var bar=document.getElementById("progress");
-window.addEventListener("scroll",function(){
-  var h=document.documentElement.scrollHeight-window.innerHeight;
-  bar.style.width=(h>0?(window.scrollY/h)*100:0)+"%";
-},{passive:true});
-var links=document.querySelectorAll(".nav-links a");
-var spy=new IntersectionObserver(function(entries){
-  entries.forEach(function(e){
-    if(e.isIntersecting){
-      links.forEach(function(l){l.classList.toggle("active",l.getAttribute("href")==="#"+e.target.id)});
-    }
-  });
-},{rootMargin:"-45% 0px -50% 0px"});
-document.querySelectorAll("main section[id]").forEach(function(s){spy.observe(s)});
-
-/* ── Reveal on scroll ── */
-var reveal=new IntersectionObserver(function(entries){
-  entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");reveal.unobserve(e.target)}});
-},{threshold:.08});
-document.querySelectorAll(".fade").forEach(function(el){reveal.observe(el)});
-
-/* ── Contact form ── */
-var form=document.getElementById("contactForm");
-var submitBtn=document.getElementById("submitBtn");
-var statusBox=document.getElementById("formStatus");
-var statusTimer;
-var BTN_LABEL="Send message \u2192";
-
-function showStatus(type,msg,autoHide){
-  clearTimeout(statusTimer);
-  statusBox.className="fstatus show "+type;
-  statusBox.textContent=msg;
-  if(autoHide){statusTimer=setTimeout(function(){statusBox.className="fstatus";statusBox.textContent=""},7000)}
-}
-
-/* clear the red outline as soon as someone fixes a field */
-form.querySelectorAll(".fi").forEach(function(f){
-  f.addEventListener("input",function(){f.classList.remove("invalid")});
-  f.addEventListener("change",function(){f.classList.remove("invalid")});
-});
-
-form.addEventListener("submit",async function(e){
-  e.preventDefault();
-  var fields=Array.from(form.querySelectorAll(".fi"));
-  var valid=true;
-  fields.forEach(function(f){
-    var ok=f.value.trim()!==""&&(f.type!=="email"||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
-    f.classList.toggle("invalid",!ok);
-    if(!ok)valid=false;
-  });
-  if(!valid){showStatus("err","Please fill in every field with a valid email address.");return}
-
-  var data=new FormData(form);
-  var payload={
-    name:data.get("name").trim(),
-    email:data.get("email").trim(),
-    service:data.get("service"),
-    message:data.get("message").trim(),
-    _gotcha:data.get("_gotcha")
-  };
-
-  submitBtn.disabled=true;
-  submitBtn.textContent="Sending\u2026";
-  try{
-    var res=await fetch("https://formspree.io/f/xwvyvkaj",{
-      method:"POST",
-      headers:{"Content-Type":"application/json","Accept":"application/json"},
-      body:JSON.stringify(payload)
-    });
-    if(res.ok){
-      form.reset();                       /* clears every field, incl. the dropdown */
-      fields.forEach(function(f){f.classList.remove("invalid")});
-      showStatus("ok","\u2713 Message sent! I'll be in touch within 24 hours.",true);
-    }else{
-      showStatus("err","Something went wrong. Please try again.");
-    }
-  }catch(err){
-    showStatus("err","Network error. Please check your connection and try again.");
-  }finally{
-    submitBtn.disabled=false;
-    submitBtn.textContent=BTN_LABEL;
+/* ───────── Hero typing line ───────── */
+(function(){
+  var el=document.getElementById("typed");if(!el)return;
+  var phrases=["Network design & setup","Cybersecurity & audits","CCTV & surveillance","Data management & reporting","AI & workflow automation"];
+  if(REDUCE){el.textContent=phrases[0];return}
+  var p=0,c=0,del=false;
+  function tick(){
+    var full=phrases[p];
+    el.textContent=full.slice(0,c);
+    var d=del?28:55;
+    if(!del&&c===full.length){d=1600;del=true}
+    else if(del&&c===0){del=false;p=(p+1)%phrases.length;d=350}
+    else c+=del?-1:1;
+    setTimeout(tick,d);
   }
-});
+  el.textContent="";tick();
+})();
+
+/* ───────── Neural-network background ───────── */
+(function(){
+  var cv=document.getElementById("neural");if(!cv||!cv.getContext||document.documentElement.classList.contains("lite"))return;
+  var ctx=cv.getContext("2d"),W=0,H=0,pts=[],mouse={x:-9999,y:-9999},colA="#7b8dff",colB="#2de0c4",raf=0;
+  function colors(){var cs=getComputedStyle(document.documentElement);colA=cs.getPropertyValue("--blue").trim()||colA;colB=cs.getPropertyValue("--teal").trim()||colB}
+  window.__netColors=colors;colors();
+  function resize(){
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    W=window.innerWidth;H=window.innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+"px";cv.style.height=H+"px";
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.round(Math.min(85,Math.max(26,(W*H)/21000)));
+    pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.32,vy:(Math.random()-.5)*.32,r:Math.random()*1.4+.8,hot:Math.random()<.22});
+    if(REDUCE)draw();
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    var maxD=135,i,j,p,q,dx,dy,d;
+    if(!REDUCE){for(i=0;i<pts.length;i++){p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}}
+    ctx.lineWidth=1;
+    for(i=0;i<pts.length;i++){
+      p=pts[i];
+      for(j=i+1;j<pts.length;j++){
+        q=pts[j];dx=p.x-q.x;dy=p.y-q.y;d=Math.sqrt(dx*dx+dy*dy);
+        if(d<maxD){ctx.globalAlpha=(1-d/maxD)*.32;ctx.strokeStyle=colA;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}
+      }
+      dx=p.x-mouse.x;dy=p.y-mouse.y;d=Math.sqrt(dx*dx+dy*dy);
+      if(d<170){ctx.globalAlpha=(1-d/170)*.6;ctx.strokeStyle=colB;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(mouse.x,mouse.y);ctx.stroke()}
+    }
+    for(i=0;i<pts.length;i++){
+      p=pts[i];ctx.globalAlpha=p.hot?.95:.6;ctx.fillStyle=p.hot?colB:colA;
+      ctx.beginPath();ctx.arc(p.x,p.y,p.hot?p.r+.7:p.r,0,6.2832);ctx.fill();
+    }
+    ctx.globalAlpha=1;
+  }
+  function loop(){draw();raf=requestAnimationFrame(loop)}
+  window.addEventListener("resize",function(){resize()});
+  window.addEventListener("pointermove",function(e){mouse.x=e.clientX;mouse.y=e.clientY},{passive:true});
+  document.addEventListener("pointerleave",function(){mouse.x=mouse.y=-9999});
+  document.addEventListener("visibilitychange",function(){if(REDUCE)return;if(document.hidden){cancelAnimationFrame(raf)}else{raf=requestAnimationFrame(loop)}});
+  resize();
+  if(!REDUCE)raf=requestAnimationFrame(loop);
+})();
+
+/* ───────── Card spotlight, progress bar, nav highlight, reveal, counters ───────── */
+(function(){
+  document.querySelectorAll(".svc,.skill-item,.exp-card,.proj,.cert-card,.ai-card,.mini-card,.ci,.form-box").forEach(function(el){el.classList.add("spot")});
+  document.addEventListener("pointermove",function(e){
+    var card=e.target.closest&&e.target.closest(".spot");if(!card)return;
+    var r=card.getBoundingClientRect();
+    card.style.setProperty("--mx",(e.clientX-r.left)+"px");card.style.setProperty("--my",(e.clientY-r.top)+"px");
+  },{passive:true});
+
+  var bar=document.getElementById("progress");
+  window.addEventListener("scroll",function(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?(window.scrollY/h)*100:0)+"%";
+  },{passive:true});
+
+  var links=document.querySelectorAll(".nav-links a");
+  var spy=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle("active",l.getAttribute("href")==="#"+e.target.id)})}});
+  },{rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("section[id]").forEach(function(s){if(s.id!=="hero")spy.observe(s)});
+
+  var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");obs.unobserve(e.target)}})},{threshold:.08});
+  document.querySelectorAll(".fade").forEach(function(el){obs.observe(el)});
+
+  /* count-up for hero stats */
+  var nums=document.querySelectorAll(".stat-num");
+  if(!REDUCE){
+    var cobs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting)return;cobs.unobserve(en.target);
+        var el=en.target,txt=el.textContent,m=txt.match(/^(\d+)(.*)$/);if(!m)return;
+        var end=parseInt(m[1],10),suf=m[2],t0=null,dur=1200;
+        function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/dur,1),v=Math.round(end*(1-Math.pow(1-k,3)));el.textContent=v+suf;if(k<1)requestAnimationFrame(step)}
+        el.textContent="0"+suf;requestAnimationFrame(step);
+      });
+    },{threshold:.6});
+    nums.forEach(function(n){cobs.observe(n)});
+  }
+})();
+
+/* ───────── Back to top ───────── */
+(function(){
+  var b=document.getElementById("toTop");if(!b)return;
+  function t(){b.classList.toggle("show",window.scrollY>600)}
+  window.addEventListener("scroll",t,{passive:true});t();
+  b.addEventListener("click",function(){window.scrollTo({top:0,behavior:REDUCE?"auto":"smooth"})});
+})();
+
+/* ───────── WhatsApp quote links ───────── */
+(function(){
+  var NUM="254790563477";
+  function wa(t){return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.getAttribute("data-wa"))});
+  document.querySelectorAll("[data-wa-service]").forEach(function(a){a.href=wa("Hello Bahati, I'd like a quote for: "+a.getAttribute("data-wa-service"))});
+  document.querySelectorAll(".svc").forEach(function(c){
+    var h=c.querySelector("h3");if(!h)return;
+    var a=document.createElement("a");a.className="svc-wa";a.target="_blank";a.rel="noopener";
+    a.href=wa("Hello Bahati, I'd like a quote for: "+h.textContent.replace(/\s+/g," ").trim());
+    a.textContent="Get a quote on WhatsApp \u2192";c.appendChild(a);
+  });
+})();
+
+/* ───────── Site assistant (answers from the content of this page) ───────── */
+(function(){
+  var fab=document.getElementById("chatFab"),panel=document.getElementById("chatPanel"),log=document.getElementById("chatLog"),
+      chipsBox=document.getElementById("chatChips"),form=document.getElementById("chatForm"),input=document.getElementById("chatInput"),
+      closeBtn=document.getElementById("chatClose"),greeted=false;
+  if(!fab||!panel)return;
+
+  var WA="https://wa.me/254790563477";
+  var KB=[
+    {id:"greet",k:["hi","hello","hey","habari","jambo","good morning","good afternoon","good evening","howdy"],
+     a:"Hello! I'm the site assistant for Bahati Okoth, IT Specialist in Kisumu. I can tell you about services, AI &amp; automation, experience, certifications, or how to get in touch.",
+     c:["Services","AI & automation","Experience","Contact"]},
+    {id:"services",k:["services","service","offer","offers","what do you do","help with","do you do","provide"],
+     a:"Bahati offers:<ul><li>Network design &amp; setup</li><li>Security audits</li><li>PC repair &amp; maintenance</li><li>IT support (on-site and remote)</li><li>Data backup &amp; recovery</li><li>CCTV &amp; surveillance</li><li>AI &amp; automation</li></ul>Ask about any of them for more detail.",
+     c:["Network setup","CCTV","AI & automation","Get a quote"]},
+    {id:"network",k:["network","networking","wifi","wi-fi","router","cabling","lan","vlan","switch","internet","structured"],
+     a:"<b>Network design &amp; setup:</b> end-to-end installation for homes and enterprises — structured cabling, routers, switches, VLANs and Wi-Fi optimised for performance and reliability. Bahati has designed and deployed a full network for a large sugar company and set up networks for several societies.",
+     c:["Security audit","Projects","Get a quote"]},
+    {id:"security",k:["security","audit","vulnerability","firewall","cybersecurity","hack","hacked","threat","protect"],
+     a:"<b>Security audit:</b> a full vulnerability assessment with a clear remediation roadmap to keep your systems protected. Bahati is also working toward CompTIA Security+.",
+     c:["Certifications","Network setup","Get a quote"]},
+    {id:"repair",k:["repair","laptop","computer","pc","virus","windows","maintenance","fix","broken","slow","hardware"],
+     a:"<b>PC repair &amp; maintenance:</b> hardware fixes, OS installations, virus removal and routine upkeep. Repair work has been done for multiple organizations, and 50+ devices have been serviced.",
+     c:["Data backup","IT support","Get a quote"]},
+    {id:"support",k:["support","helpdesk","troubleshoot","remote","onsite","on-site","printer"],
+     a:"<b>IT support:</b> on-site and remote helpdesk support — troubleshooting, system administration and user assistance.",
+     c:["Services","Get a quote","Contact"]},
+    {id:"backup",k:["backup","recovery","recover","restore","lost","deleted","corrupted","data loss"],
+     a:"<b>Data backup &amp; recovery:</b> automated backup solutions and emergency data recovery from failed or corrupted systems.",
+     c:["PC repair","Get a quote","Contact"]},
+    {id:"cctv",k:["cctv","camera","cameras","surveillance","nvr","dvr","ip camera"],
+     a:"<b>CCTV &amp; surveillance:</b> IP camera and NVR system installation for comprehensive home and business security. Skills include IP cameras, NVR/DVR setup and remote monitoring.",
+     c:["Services","Get a quote","Contact"]},
+    {id:"data",k:["database","data","analysis","reporting","reports","records","verification","collection"],
+     a:"<b>Data work:</b> Bahati has managed databases for sugar companies and schools (data entry, integrity checks, access management, backups, reporting) and run data collection, verification and analysis workflows for organizations.",
+     c:["AI & automation","Projects","Experience"]},
+    {id:"ai",k:["ai","artificial intelligence","automation","automate","chatbot","workflow","gpt","machine learning","ai tools"],
+     a:"<b>AI &amp; automation:</b> setting up AI tools and training teams, automating repetitive work like reporting and data entry, AI-assisted data analysis, and secure AI adoption (privacy, access control and safe-use policies). <a href=\"#ai\">See the AI section</a>.",
+     c:["Get a quote","Services","Contact"]},
+    {id:"experience",k:["experience","work history","worked","employer","job","career","abt","kibos","years","background"],
+     a:"Bahati has 5+ years of experience:<ul><li><b>County IT Assistant</b>, Abt Global — 4.5 years</li><li><b>IT Consultant</b>, Kibos Sugar Company — 1 year</li></ul>",
+     c:["Education","Certifications","Projects"]},
+    {id:"education",k:["education","degree","university","school","studied","graduate","graduated","garissa","bsc","qualification"],
+     a:"Bachelor of Science in Information Sciences (specialization in Information Technology) from Garissa University, graduated March 2021.",
+     c:["Certifications","Experience","Contact"]},
+    {id:"certs",k:["certification","certifications","certified","ccna","cisco","security+","comptia","certificate"],
+     a:"Two certifications are in progress: <b>Cisco CCNA</b> and <b>CompTIA Security+</b>. Both are being pursued actively, backed by hands-on experience.",
+     c:["Experience","Education","Contact"]},
+    {id:"projects",k:["project","projects","portfolio","featured","previous work","examples"],
+     a:"Featured work:<ul><li>Enterprise network for a sugar company</li><li>Network setup for several societies</li><li>Computer repair for organizations</li><li>Data collection, verification &amp; analysis</li><li>Database management for sugar companies &amp; schools</li></ul>",
+     c:["Network setup","Data work","Contact"]},
+    {id:"location",k:["where","location","located","based","kisumu","kenya","area","travel","nairobi","mombasa"],
+     a:"Bahati is based in Kisumu, Kenya, and is available on-site and remotely across Kenya.",
+     c:["Contact","Services","Availability"]},
+    {id:"availability",k:["available","availability","hire","hiring","free","open to work","book","booking"],
+     a:"Yes — Bahati is currently <b>available for hire</b>. The quickest way to start is the contact form or WhatsApp.",
+     c:["Contact","Get a quote"]},
+    {id:"response",k:["response","reply","how long","how soon","turnaround","respond"],
+     a:"Messages are answered within 24 hours.",
+     c:["Contact","Get a quote"]},
+    {id:"quote",k:["price","pricing","cost","quote","how much","rates","charge","budget","fee","fees"],
+     a:"Prices depend on the size of the job, so each one is quoted individually (see the <a href=\"#packages\">packages</a>). For a quote, <a href=\"#contact\">describe your project in the contact form</a> or <a href=\"WA_LINK\" target=\"_blank\" rel=\"noopener\">message on WhatsApp</a>.",
+     c:["Contact","Services"]},
+    {id:"contact",k:["contact","email","phone","call","whatsapp","reach","message","talk","get in touch","number"],
+     a:"You can reach Bahati by:<ul><li>Email: okoth.bahati@gmail.com</li><li><a href=\"WA_LINK\" target=\"_blank\" rel=\"noopener\">WhatsApp</a></li><li><a href=\"#contact\">The contact form</a> on this page</li></ul>Replies come within 24 hours.",
+     c:["Get a quote","Services"]},
+    {id:"who",k:["who","about","bahati","okoth","yourself","introduce"],
+     a:"Bahati Okoth is an IT Specialist in Kisumu, Kenya, with 5+ years of experience in networking, cybersecurity, systems support and data management, and a BSc in Information Sciences.",
+     c:["Experience","Services","Contact"]},
+    {id:"thanks",k:["thanks","thank you","thx","asante","cheers","great","awesome","perfect"],
+     a:"You're welcome! If you'd like to move forward, the contact form or WhatsApp is the fastest way.",
+     c:["Contact","Services"]},
+    {id:"bye",k:["bye","goodbye","see you","later","kwaheri"],
+     a:"Goodbye! Feel free to come back any time.",c:[]}
+  ];
+  var CHIP_TO_QUERY={"Services":"services","AI & automation":"ai automation","Experience":"experience","Contact":"contact","Network setup":"network","CCTV":"cctv","Get a quote":"quote","Security audit":"security audit","Projects":"projects","Certifications":"certifications","Education":"education","Data backup":"backup","PC repair":"repair","IT support":"support","Data work":"data","Availability":"available"};
+  var FALLBACK={a:"I'm not sure about that one. I can help with services, AI &amp; automation, experience, certifications, location, or contact details — or leave a message in the <a href=\"#contact\">contact form</a> and Bahati will reply within 24 hours.",c:["Services","Experience","Contact"]};
+
+  function scroll(){log.scrollTop=log.scrollHeight}
+  function add(html,who,asText){
+    var d=document.createElement("div");d.className="msg "+who;
+    if(asText)d.textContent=html;else d.innerHTML=html.replace(/WA_LINK/g,WA);
+    log.appendChild(d);scroll();return d;
+  }
+  function setChips(list){
+    chipsBox.innerHTML="";
+    (list||[]).forEach(function(label){
+      var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=label;
+      b.addEventListener("click",function(){ask(label,CHIP_TO_QUERY[label]||label)});
+      chipsBox.appendChild(b);
+    });
+  }
+  function answer(q){
+    var best=null,top=0;
+    KB.forEach(function(e){var s=score(q,e.k);if(s>top){top=s;best=e}});
+    return best||FALLBACK;
+  }
+  function ask(shown,query){
+    add(shown,"user",true);setChips([]);
+    var t=document.createElement("div");t.className="msg bot typing";t.innerHTML="<i></i><i></i><i></i>";log.appendChild(t);scroll();
+    var res=answer(query||shown);
+    setTimeout(function(){t.remove();add(res.a,"bot");setChips(res.c)},REDUCE?0:550);
+  }
+  function open(){
+    panel.classList.add("open");document.body.classList.add("chat-open");fab.setAttribute("aria-expanded","true");
+    if(!greeted){greeted=true;add(KB[0].a,"bot");setChips(KB[0].c)}
+    setTimeout(function(){input.focus()},50);
+  }
+  function close(){panel.classList.remove("open");document.body.classList.remove("chat-open");fab.setAttribute("aria-expanded","false")}
+  fab.addEventListener("click",function(){panel.classList.contains("open")?close():open()});
+  closeBtn.addEventListener("click",close);
+  form.addEventListener("submit",function(e){
+    e.preventDefault();var v=input.value.trim();if(!v)return;input.value="";ask(v,v);
+  });
+  log.addEventListener("click",function(e){var a=e.target.closest("a[href^='#']");if(a)close()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){close();closeMenu()}});
+})();
 </script>
 </body>
 </html>
